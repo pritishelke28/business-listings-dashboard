@@ -1,0 +1,4402 @@
+[
+  {
+    "business_name": "Green Sethi Academy",
+    "category": "Education & Coaching",
+    "city": "Delhi",
+    "address": "H.No. 57, Kala Zila, Nostrum Nagar, Delhi",
+    "phone": "+91 7457223434",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Rohtak Kirana Store",
+    "category": "Grocery Store",
+    "city": "Bhopal",
+    "address": "150, Dua Street, Adipisci Nagar, Bhopal",
+    "phone": null,
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Metro Collections",
+    "category": "Clothing Store",
+    "city": "Hyderabad",
+    "address": "72, Yogi Road, Amet Nagar, Hyderabad",
+    "phone": "+91 9346295181",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Golden Chopra Motors",
+    "category": "Automobile Service",
+    "city": "Kolkata",
+    "address": "80, Thakur Path, Nemo Nagar, Kolkata",
+    "phone": "+91 7021230926",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Cherian Cake Shop",
+    "category": "Bakery",
+    "city": "Pune",
+    "address": "884, Sem Nagar, Amet Nagar, Pune",
+    "phone": "+91 8102923396",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Prime Mane Cake Shop",
+    "category": "Bakery",
+    "city": "Delhi",
+    "address": "H.No. 26, Salvi Nagar, Modi Nagar, Delhi",
+    "phone": "+91 9644715695",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Kadapa Hardware",
+    "category": "Hardware Store",
+    "city": "Jaipur",
+    "address": "H.No. 70, Behl Ganj, Quis Nagar, Jaipur",
+    "phone": null,
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Prasad Institute",
+    "category": "Education & Coaching",
+    "city": "Lucknow",
+    "address": "H.No. 531, Bal Chowk, Accusantium Nagar, Lucknow",
+    "phone": "+91 7150196673",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Prime Clinic",
+    "category": "Hospital",
+    "city": "Delhi",
+    "address": "21, Bhattacharyya Street, Maiores Nagar, Delhi",
+    "phone": "+91 8485793320",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "City Chadha Gadget Hub",
+    "category": "Electronics Store",
+    "city": "Pune",
+    "address": "89, Savant Chowk, Dignissimos Nagar, Pune",
+    "phone": "+91 9239894939",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Samra Properties",
+    "category": "Real Estate",
+    "city": "Surat",
+    "address": "38, Shetty Marg, Nostrum Nagar, Surat",
+    "phone": "+91 8243345382",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Classic Kapoor Supermarket",
+    "category": "Grocery Store",
+    "city": "Jaipur",
+    "address": "89, Shere Road, Voluptatibus Nagar, Jaipur",
+    "phone": "+91 9542717331",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Sunrise Ganesh Cafe",
+    "category": "Restaurant",
+    "city": "Indore",
+    "address": "47, Upadhyay Marg, Culpa Nagar, Indore",
+    "phone": null,
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Karnal Supermarket",
+    "category": "Grocery Store",
+    "city": "Pune",
+    "address": "132, Sen Nagar, Voluptas Nagar, Pune",
+    "phone": "+91 9996794259",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "City Bedi Mobile Store",
+    "category": "Electronics Store",
+    "city": "Chennai",
+    "address": "94/23, Keer Marg, Itaque Nagar, Chennai",
+    "phone": "+91 8403886484",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Tiruchirappalli Fitness Studio",
+    "category": "Gym & Fitness",
+    "city": "Hyderabad",
+    "address": "H.No. 08, Rajagopalan Road, Neque Nagar, Hyderabad",
+    "phone": null,
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Ranchi Spa",
+    "category": "Salon & Spa",
+    "city": "Bangalore",
+    "address": "H.No. 82, Palan Marg, Sunt Nagar, Bangalore",
+    "phone": "+91 8260860019",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "National Tools & Traders",
+    "category": "Hardware Store",
+    "city": "Jaipur",
+    "address": "H.No. 408, Chand Zila, Reiciendis Nagar, Jaipur",
+    "phone": "+91 7375399353",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Shree Minhas Multispeciality Hospital",
+    "category": "Hospital",
+    "city": "Indore",
+    "address": "906, Prasad, Sunt Nagar, Indore",
+    "phone": "+91 8486710425",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "National Supermarket",
+    "category": "Grocery Store",
+    "city": "Chennai",
+    "address": "310, Balay Path, Repellat Nagar, Chennai",
+    "phone": "+91 7977993748",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Thaman Properties",
+    "category": "Real Estate",
+    "city": "Hyderabad",
+    "address": "H.No. 641, Dhar, Vero Nagar, Hyderabad",
+    "phone": "+91 9551479514",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "New Builders",
+    "category": "Real Estate",
+    "city": "Pune",
+    "address": "66, Raja Marg, Repellendus Nagar, Pune",
+    "phone": "+91 9879350306",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Shree Bistro",
+    "category": "Restaurant",
+    "city": "Hyderabad",
+    "address": "65/51, Joshi Ganj, Reprehenderit Nagar, Hyderabad",
+    "phone": "+91 9673919071",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Virk Digital World",
+    "category": "Electronics Store",
+    "city": "Bangalore",
+    "address": "53/80, Upadhyay Path, Odio Nagar, Bangalore",
+    "phone": "+91 9858789507",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Dhillon Collections",
+    "category": "Clothing Store",
+    "city": "Bhopal",
+    "address": "44/023, Vohra Zila, Architecto Nagar, Bhopal",
+    "phone": "+91 8307498039",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Tara CrossFit Box",
+    "category": "Gym & Fitness",
+    "city": "Ahmedabad",
+    "address": "58, Chand Chowk, Ipsa Nagar, Ahmedabad",
+    "phone": "+91 8107812757",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "New Motors",
+    "category": "Automobile Service",
+    "city": "Hyderabad",
+    "address": "H.No. 728, Bali Circle, Nostrum Nagar, Hyderabad",
+    "phone": "+91 7192940007",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Ram Cafe",
+    "category": "Restaurant",
+    "city": "Chandigarh",
+    "address": "60/37, Bumb Zila, Quisquam Nagar, Chandigarh",
+    "phone": "+91 8590638080",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Bhind Digital World",
+    "category": "Electronics Store",
+    "city": "Nagpur",
+    "address": "64/288, Loyal Street, Aspernatur Nagar, Nagpur",
+    "phone": "+91 7623922363",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Imphal Institute",
+    "category": "Education & Coaching",
+    "city": "Kolkata",
+    "address": "H.No. 875, Dyal Street, Ipsum Nagar, Kolkata",
+    "phone": "+91 9389017100",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Ramagundam Academy",
+    "category": "Education & Coaching",
+    "city": "Surat",
+    "address": "18/189, Andra Ganj, Incidunt Nagar, Surat",
+    "phone": "+91 9623324322",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Hegde Collections",
+    "category": "Clothing Store",
+    "city": "Hyderabad",
+    "address": "978, Baral Street, Suscipit Nagar, Hyderabad",
+    "phone": "+91 7912770637",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Shree Grooming Studio",
+    "category": "Salon & Spa",
+    "city": "Ahmedabad",
+    "address": "23/932, Bhatnagar, Unde Nagar, Ahmedabad",
+    "phone": "+91 8771311934",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Ambarnath Apparel Store",
+    "category": "Clothing Store",
+    "city": "Bangalore",
+    "address": "64, Mannan Path, Dicta Nagar, Bangalore",
+    "phone": "+91 8314117685",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Narasaraopet Cake Shop",
+    "category": "Bakery",
+    "city": "Mumbai",
+    "address": "59, Om Circle, Sunt Nagar, Mumbai",
+    "phone": "+91 9282582845",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "City Nadig Supermarket",
+    "category": "Grocery Store",
+    "city": "Ahmedabad",
+    "address": "12, Magar Chowk, Laboriosam Nagar, Ahmedabad",
+    "phone": "+91 7191685914",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "New Car Service Center",
+    "category": "Automobile Service",
+    "city": "Mumbai",
+    "address": "H.No. 94, Sen Chowk, Minima Nagar, Mumbai",
+    "phone": "+91 8647779615",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Samra Kitchen",
+    "category": "Restaurant",
+    "city": "Jaipur",
+    "address": "90/283, Boase, Autem Nagar, Jaipur",
+    "phone": null,
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Sunrise Coaching Classes",
+    "category": "Education & Coaching",
+    "city": "Chandigarh",
+    "address": "058, Krishna, Nihil Nagar, Chandigarh",
+    "phone": "+91 8866742271",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Sunrise Mahal Realty",
+    "category": "Real Estate",
+    "city": "Mumbai",
+    "address": "H.No. 544, Rattan Path, Debitis Nagar, Mumbai",
+    "phone": "+91 7669397782",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Dugal Health Club",
+    "category": "Gym & Fitness",
+    "city": "Hyderabad",
+    "address": "H.No. 34, Sarraf Zila, Esse Nagar, Hyderabad",
+    "phone": "+91 7983069929",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Metro Beauty Parlour",
+    "category": "Salon & Spa",
+    "city": "Mumbai",
+    "address": "H.No. 79, Kala Path, In Nagar, Mumbai",
+    "phone": null,
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "United Dhar Motors",
+    "category": "Automobile Service",
+    "city": "Chennai",
+    "address": "83/94, Kuruvilla Chowk, Rerum Nagar, Chennai",
+    "phone": "+91 9881142018",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Prime Sem Nursing Home",
+    "category": "Hospital",
+    "city": "Bangalore",
+    "address": "25, Tella Nagar, Cupiditate Nagar, Bangalore",
+    "phone": "+91 9644795717",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Sri Bistro",
+    "category": "Restaurant",
+    "city": "Surat",
+    "address": "12/92, Uppal Road, Mollitia Nagar, Surat",
+    "phone": "+91 7440044664",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Royal Sethi Grooming Studio",
+    "category": "Salon & Spa",
+    "city": "Nagpur",
+    "address": "H.No. 029, Raj Zila, Libero Nagar, Nagpur",
+    "phone": "+91 7690154942",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Jehanabad Institute",
+    "category": "Education & Coaching",
+    "city": "Surat",
+    "address": "26, Oak Street, Explicabo Nagar, Surat",
+    "phone": "+91 9975816658",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "New Institute",
+    "category": "Education & Coaching",
+    "city": "Kolkata",
+    "address": "974, Dave Road, Assumenda Nagar, Kolkata",
+    "phone": "+91 7428693507",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Karaikudi Digital World",
+    "category": "Electronics Store",
+    "city": "Nagpur",
+    "address": "28, Subramanian, Cum Nagar, Nagpur",
+    "phone": "+91 7366519862",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Prime Warrior Electronics",
+    "category": "Electronics Store",
+    "city": "Jaipur",
+    "address": "531, Konda Street, Possimus Nagar, Jaipur",
+    "phone": "+91 7485266333",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "United Cafe",
+    "category": "Restaurant",
+    "city": "Chennai",
+    "address": "H.No. 813, Vora Street, Veritatis Nagar, Chennai",
+    "phone": "+91 7688399399",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Alwar Institute",
+    "category": "Education & Coaching",
+    "city": "Delhi",
+    "address": "66/292, Basak, Laboriosam Nagar, Delhi",
+    "phone": "+91 9455830257",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Chinsurah Mobile Store",
+    "category": "Electronics Store",
+    "city": "Indore",
+    "address": "43, Tripathi Street, Praesentium Nagar, Indore",
+    "phone": null,
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Prasad CrossFit Box",
+    "category": "Gym & Fitness",
+    "city": "Indore",
+    "address": "H.No. 19, Mitter Ganj, Harum Nagar, Indore",
+    "phone": "+91 9580024168",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Naik Restaurant",
+    "category": "Restaurant",
+    "city": "Chandigarh",
+    "address": "H.No. 030, Dara Street, Sapiente Nagar, Chandigarh",
+    "phone": "+91 8508355830",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Deol Fashion",
+    "category": "Clothing Store",
+    "city": "Hyderabad",
+    "address": "19/73, Chandra Circle, Ea Nagar, Hyderabad",
+    "phone": "+91 7912919099",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Classic Dhar CrossFit Box",
+    "category": "Gym & Fitness",
+    "city": "Surat",
+    "address": "H.No. 69, Raghavan Marg, Magnam Nagar, Surat",
+    "phone": "+91 7377944237",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Panvel Realty",
+    "category": "Real Estate",
+    "city": "Chennai",
+    "address": "H.No. 29, Khare Zila, Dolor Nagar, Chennai",
+    "phone": "+91 9576951114",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Soni Realty",
+    "category": "Real Estate",
+    "city": "Jaipur",
+    "address": "56/76, Kumer Nagar, Omnis Nagar, Jaipur",
+    "phone": "+91 9322567154",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Nadiad Motors",
+    "category": "Automobile Service",
+    "city": "Bhopal",
+    "address": "04/17, Reddy Nagar, Sit Nagar, Bhopal",
+    "phone": null,
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Classic Health Club",
+    "category": "Gym & Fitness",
+    "city": "Lucknow",
+    "address": "73/02, Sankaran Zila, Eius Nagar, Lucknow",
+    "phone": "+91 7984076469",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Sunrise Thaker Institute",
+    "category": "Education & Coaching",
+    "city": "Kolkata",
+    "address": "798, Narayan Chowk, Sapiente Nagar, Kolkata",
+    "phone": "+91 7628665108",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Chopra Confectionery",
+    "category": "Bakery",
+    "city": "Surat",
+    "address": "780, Biswas Road, Perspiciatis Nagar, Surat",
+    "phone": "+91 7986163225",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Chandrapur Cafe",
+    "category": "Restaurant",
+    "city": "Chennai",
+    "address": "04/736, Nagar Road, Repellendus Nagar, Chennai",
+    "phone": "+91 8987995813",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Hayer Tools & Traders",
+    "category": "Hardware Store",
+    "city": "Ahmedabad",
+    "address": "H.No. 47, Palan Circle, Exercitationem Nagar, Ahmedabad",
+    "phone": "+91 9600932241",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Classic Sant Grooming Studio",
+    "category": "Salon & Spa",
+    "city": "Chennai",
+    "address": "H.No. 68, Maharaj Nagar, Veritatis Nagar, Chennai",
+    "phone": null,
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Bahri Coaching Classes",
+    "category": "Education & Coaching",
+    "city": "Chennai",
+    "address": "H.No. 79, Suri Ganj, Quidem Nagar, Chennai",
+    "phone": null,
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Prime Collections",
+    "category": "Clothing Store",
+    "city": "Ahmedabad",
+    "address": "65/104, Din Chowk, Dicta Nagar, Ahmedabad",
+    "phone": "+91 9903692544",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Saharsa Apparel Store",
+    "category": "Clothing Store",
+    "city": "Nagpur",
+    "address": "H.No. 12, Lanka Ganj, Nulla Nagar, Nagpur",
+    "phone": "+91 9149710726",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Kolhapur Bakery",
+    "category": "Bakery",
+    "city": "Hyderabad",
+    "address": "H.No. 78, Tiwari Nagar, Dicta Nagar, Hyderabad",
+    "phone": null,
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Tadepalligudem Spa",
+    "category": "Salon & Spa",
+    "city": "Ahmedabad",
+    "address": "H.No. 06, Bawa Ganj, Aperiam Nagar, Ahmedabad",
+    "phone": "+91 8831488047",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Hosur Building Materials",
+    "category": "Hardware Store",
+    "city": "Lucknow",
+    "address": "86/14, Singh Marg, Distinctio Nagar, Lucknow",
+    "phone": "+91 8795268446",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Golden Tandon Mart",
+    "category": "Grocery Store",
+    "city": "Chandigarh",
+    "address": "H.No. 94, Bhavsar Zila, Debitis Nagar, Chandigarh",
+    "phone": "+91 9752093579",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Kochi Motors",
+    "category": "Automobile Service",
+    "city": "Ahmedabad",
+    "address": "470, Ramakrishnan Road, Esse Nagar, Ahmedabad",
+    "phone": null,
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Modern Garments",
+    "category": "Clothing Store",
+    "city": "Chennai",
+    "address": "H.No. 89, Seth Road, Id Nagar, Chennai",
+    "phone": null,
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Dash Bakery",
+    "category": "Bakery",
+    "city": "Nagpur",
+    "address": "54, Nazareth Circle, Assumenda Nagar, Nagpur",
+    "phone": null,
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Sunrise CrossFit Box",
+    "category": "Gym & Fitness",
+    "city": "Jaipur",
+    "address": "H.No. 71, Gulati Nagar, Omnis Nagar, Jaipur",
+    "phone": "+91 8376761049",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Golden Mart",
+    "category": "Grocery Store",
+    "city": "Mumbai",
+    "address": "15/29, Dhillon Marg, At Nagar, Mumbai",
+    "phone": "+91 7978461116",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Sani Motors",
+    "category": "Automobile Service",
+    "city": "Nagpur",
+    "address": "46/245, Kar Nagar, Nam Nagar, Nagpur",
+    "phone": "+91 8591313804",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Sharaf CrossFit Box",
+    "category": "Gym & Fitness",
+    "city": "Surat",
+    "address": "41/496, Saxena, Necessitatibus Nagar, Surat",
+    "phone": "+91 7418291560",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Metro Restaurant",
+    "category": "Restaurant",
+    "city": "Bhopal",
+    "address": "75/37, Upadhyay Chowk, Ipsum Nagar, Bhopal",
+    "phone": null,
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Royal Digital World",
+    "category": "Electronics Store",
+    "city": "Chandigarh",
+    "address": "93/658, Talwar Street, Iusto Nagar, Chandigarh",
+    "phone": "+91 8072637742",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Hapur CrossFit Box",
+    "category": "Gym & Fitness",
+    "city": "Pune",
+    "address": "930, Dhar Street, Reprehenderit Nagar, Pune",
+    "phone": "+91 7268371644",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Raju Kirana Store",
+    "category": "Grocery Store",
+    "city": "Jaipur",
+    "address": "H.No. 045, Pandey Zila, Rerum Nagar, Jaipur",
+    "phone": "+91 9559995426",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Prime Dhaba",
+    "category": "Restaurant",
+    "city": "Hyderabad",
+    "address": "335, Menon Marg, Porro Nagar, Hyderabad",
+    "phone": "+91 7781626544",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Golden Dhar Coaching Classes",
+    "category": "Education & Coaching",
+    "city": "Delhi",
+    "address": "61, Bhavsar Zila, Vitae Nagar, Delhi",
+    "phone": "+91 7549889415",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Jayaraman Kirana Store",
+    "category": "Grocery Store",
+    "city": "Nagpur",
+    "address": "H.No. 94, Ramaswamy Circle, Commodi Nagar, Nagpur",
+    "phone": "+91 7354285849",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Bali Nursing Home",
+    "category": "Hospital",
+    "city": "Lucknow",
+    "address": "63/48, Shere Chowk, Nihil Nagar, Lucknow",
+    "phone": null,
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Green Loke Academy",
+    "category": "Education & Coaching",
+    "city": "Hyderabad",
+    "address": "H.No. 86, Bandi Circle, Asperiores Nagar, Hyderabad",
+    "phone": "+91 8967425866",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Sunrise Panchal Bistro",
+    "category": "Restaurant",
+    "city": "Pune",
+    "address": "H.No. 280, Bava Marg, Itaque Nagar, Pune",
+    "phone": null,
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Etawah CrossFit Box",
+    "category": "Gym & Fitness",
+    "city": "Mumbai",
+    "address": "H.No. 645, Gopal Chowk, Enim Nagar, Mumbai",
+    "phone": null,
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Saran Tutorials",
+    "category": "Education & Coaching",
+    "city": "Bhopal",
+    "address": "518, Biswas Path, Hic Nagar, Bhopal",
+    "phone": "+91 9404578386",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Panihati Nursing Home",
+    "category": "Hospital",
+    "city": "Lucknow",
+    "address": "06/35, Pillai Ganj, Laboriosam Nagar, Lucknow",
+    "phone": "+91 8941445179",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Motihari Fashion",
+    "category": "Clothing Store",
+    "city": "Chandigarh",
+    "address": "85, Pai, Doloribus Nagar, Chandigarh",
+    "phone": "+91 8522784691",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "New Delhi Institute",
+    "category": "Education & Coaching",
+    "city": "Kolkata",
+    "address": "356, Chauhan Zila, Voluptatum Nagar, Kolkata",
+    "phone": "+91 7595873904",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Modern Sampath Health Club",
+    "category": "Gym & Fitness",
+    "city": "Indore",
+    "address": "39/144, Wali Road, Occaecati Nagar, Indore",
+    "phone": "+91 9297646211",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Lad Dhaba",
+    "category": "Restaurant",
+    "city": "Jaipur",
+    "address": "06/55, Majumdar, Cum Nagar, Jaipur",
+    "phone": "+91 8600982768",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Golden Mart",
+    "category": "Grocery Store",
+    "city": "Ahmedabad",
+    "address": "82/329, Shenoy Road, Quaerat Nagar, Ahmedabad",
+    "phone": null,
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Sri Solanki Bakery",
+    "category": "Bakery",
+    "city": "Nagpur",
+    "address": "H.No. 903, Murthy Nagar, Perferendis Nagar, Nagpur",
+    "phone": "+91 8739755056",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Thanjavur General Store",
+    "category": "Grocery Store",
+    "city": "Jaipur",
+    "address": "55/75, Parikh Circle, Molestiae Nagar, Jaipur",
+    "phone": "+91 7823740217",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Nair General Store",
+    "category": "Grocery Store",
+    "city": "Hyderabad",
+    "address": "53/341, Bhagat Nagar, Voluptas Nagar, Hyderabad",
+    "phone": "+91 9420273464",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Mannan General Store",
+    "category": "Grocery Store",
+    "city": "Lucknow",
+    "address": "14, Karpe Street, Rem Nagar, Lucknow",
+    "phone": "+91 8182533519",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Royal Bhavsar Bistro",
+    "category": "Restaurant",
+    "city": "Nagpur",
+    "address": "73, Mohan Street, Unde Nagar, Nagpur",
+    "phone": null,
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Avadi Motors",
+    "category": "Automobile Service",
+    "city": "Chennai",
+    "address": "H.No. 21, Bhatt Chowk, Blanditiis Nagar, Chennai",
+    "phone": null,
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Haridwar Builders",
+    "category": "Real Estate",
+    "city": "Chennai",
+    "address": "28/442, Manne Street, Ad Nagar, Chennai",
+    "phone": "+91 7168343092",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Salem Salon",
+    "category": "Salon & Spa",
+    "city": "Chandigarh",
+    "address": "73/57, Deshmukh, Quis Nagar, Chandigarh",
+    "phone": null,
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Royal Bains Coaching Classes",
+    "category": "Education & Coaching",
+    "city": "Mumbai",
+    "address": "697, Saran Ganj, Repellat Nagar, Mumbai",
+    "phone": null,
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Sehgal Beauty Parlour",
+    "category": "Salon & Spa",
+    "city": "Jaipur",
+    "address": "52/90, Choudhury Zila, Rerum Nagar, Jaipur",
+    "phone": "+91 8246469049",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Sri Nursing Home",
+    "category": "Hospital",
+    "city": "Chandigarh",
+    "address": "37/33, Agate Street, Distinctio Nagar, Chandigarh",
+    "phone": "+91 9425123006",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Classic Institute",
+    "category": "Education & Coaching",
+    "city": "Hyderabad",
+    "address": "935, Rout Ganj, Repudiandae Nagar, Hyderabad",
+    "phone": "+91 7569582350",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Akola Digital World",
+    "category": "Electronics Store",
+    "city": "Mumbai",
+    "address": "05/737, Khurana, Voluptatibus Nagar, Mumbai",
+    "phone": "+91 7758547762",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Golla Nursing Home",
+    "category": "Hospital",
+    "city": "Nagpur",
+    "address": "78/51, Ramaswamy Road, Doloremque Nagar, Nagpur",
+    "phone": "+91 9581591927",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Sunrise Coaching Classes",
+    "category": "Education & Coaching",
+    "city": "Indore",
+    "address": "17/97, Nayar Zila, Alias Nagar, Indore",
+    "phone": "+91 9122129528",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Royal Kulkarni Electronics",
+    "category": "Electronics Store",
+    "city": "Delhi",
+    "address": "85, Bajwa Nagar, Animi Nagar, Delhi",
+    "phone": "+91 9700884607",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Green Dugal Tools & Traders",
+    "category": "Hardware Store",
+    "city": "Delhi",
+    "address": "738, Dutta Chowk, Nesciunt Nagar, Delhi",
+    "phone": "+91 7892075597",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Metro Hardware",
+    "category": "Hardware Store",
+    "city": "Ahmedabad",
+    "address": "080, Naik Chowk, Fugiat Nagar, Ahmedabad",
+    "phone": "+91 9406952247",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "City Hospital",
+    "category": "Hospital",
+    "city": "Mumbai",
+    "address": "15, Mani Street, Tempora Nagar, Mumbai",
+    "phone": "+91 9202945325",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Adoni Dhaba",
+    "category": "Restaurant",
+    "city": "Indore",
+    "address": "H.No. 880, Karnik Marg, Velit Nagar, Indore",
+    "phone": "+91 7594786720",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Alappuzha Tutorials",
+    "category": "Education & Coaching",
+    "city": "Chandigarh",
+    "address": "32, Savant Chowk, Sint Nagar, Chandigarh",
+    "phone": "+91 8092152081",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Tiruvottiyur Spa",
+    "category": "Salon & Spa",
+    "city": "Chandigarh",
+    "address": "638, Nayak Ganj, Illo Nagar, Chandigarh",
+    "phone": "+91 7944496846",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Shree Tata Tyre Shop",
+    "category": "Automobile Service",
+    "city": "Mumbai",
+    "address": "09/061, Sehgal Zila, Sapiente Nagar, Mumbai",
+    "phone": "+91 7379862976",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Saharsa Bistro",
+    "category": "Restaurant",
+    "city": "Surat",
+    "address": "H.No. 815, Khanna Marg, Tempore Nagar, Surat",
+    "phone": null,
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Barasat CrossFit Box",
+    "category": "Gym & Fitness",
+    "city": "Lucknow",
+    "address": "H.No. 470, Barad Path, Porro Nagar, Lucknow",
+    "phone": "+91 7667045003",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Ongole Gadget Hub",
+    "category": "Electronics Store",
+    "city": "Bhopal",
+    "address": "H.No. 383, Anne Nagar, Praesentium Nagar, Bhopal",
+    "phone": null,
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Sibal Properties",
+    "category": "Real Estate",
+    "city": "Indore",
+    "address": "H.No. 088, Rege Chowk, Voluptatibus Nagar, Indore",
+    "phone": "+91 7044882384",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Golden Salon",
+    "category": "Salon & Spa",
+    "city": "Hyderabad",
+    "address": "97/329, Tata Nagar, Tenetur Nagar, Hyderabad",
+    "phone": "+91 7504575323",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Pali Multispeciality Hospital",
+    "category": "Hospital",
+    "city": "Jaipur",
+    "address": "42, Basak Street, Consectetur Nagar, Jaipur",
+    "phone": "+91 7798669871",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Chauhan Mobile Store",
+    "category": "Electronics Store",
+    "city": "Kolkata",
+    "address": "28/187, Karpe Zila, Distinctio Nagar, Kolkata",
+    "phone": "+91 7905264387",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Sri Karnik Auto Care",
+    "category": "Automobile Service",
+    "city": "Chennai",
+    "address": "66/47, Gandhi Chowk, Mollitia Nagar, Chennai",
+    "phone": "+91 8900296499",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Modern Das Digital World",
+    "category": "Electronics Store",
+    "city": "Ahmedabad",
+    "address": "H.No. 280, Prashad Zila, Incidunt Nagar, Ahmedabad",
+    "phone": "+91 8780759441",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Rattan Fitness Studio",
+    "category": "Gym & Fitness",
+    "city": "Chandigarh",
+    "address": "62/25, Sarkar Chowk, Eligendi Nagar, Chandigarh",
+    "phone": "+91 7765363841",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Hazaribagh CrossFit Box",
+    "category": "Gym & Fitness",
+    "city": "Nagpur",
+    "address": "326, Karnik Circle, Culpa Nagar, Nagpur",
+    "phone": "+91 9174795461",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "National Gala Hardware",
+    "category": "Hardware Store",
+    "city": "Mumbai",
+    "address": "794, Kadakia Ganj, Natus Nagar, Mumbai",
+    "phone": "+91 9864567711",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Banerjee Tyre Shop",
+    "category": "Automobile Service",
+    "city": "Bhopal",
+    "address": "16, Bhandari, Velit Nagar, Bhopal",
+    "phone": "+91 9145530232",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Shimla Tools & Traders",
+    "category": "Hardware Store",
+    "city": "Indore",
+    "address": "04/439, Cheema Nagar, Quod Nagar, Indore",
+    "phone": "+91 9791053065",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Tiruppur Car Service Center",
+    "category": "Automobile Service",
+    "city": "Kolkata",
+    "address": "H.No. 996, Vohra Ganj, Quasi Nagar, Kolkata",
+    "phone": "+91 7117690931",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "City Garments",
+    "category": "Clothing Store",
+    "city": "Surat",
+    "address": "93, Badami Road, Cumque Nagar, Surat",
+    "phone": "+91 7322593066",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Green Khosla Spa",
+    "category": "Salon & Spa",
+    "city": "Ahmedabad",
+    "address": "90/246, Bose Nagar, Sed Nagar, Ahmedabad",
+    "phone": "+91 7150752516",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Talwar Multispeciality Hospital",
+    "category": "Hospital",
+    "city": "Pune",
+    "address": "69/812, Radhakrishnan, Distinctio Nagar, Pune",
+    "phone": "+91 8350284177",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Phusro Mobile Store",
+    "category": "Electronics Store",
+    "city": "Bangalore",
+    "address": "476, Dhingra Nagar, Aspernatur Nagar, Bangalore",
+    "phone": "+91 7789175230",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Classic Kalita Digital World",
+    "category": "Electronics Store",
+    "city": "Hyderabad",
+    "address": "43/053, Bhat, Dolorum Nagar, Hyderabad",
+    "phone": "+91 9185111231",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Rampur Clinic",
+    "category": "Hospital",
+    "city": "Surat",
+    "address": "74/947, Ghose Zila, Repellendus Nagar, Surat",
+    "phone": "+91 8925349210",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Golden Upadhyay Cake Shop",
+    "category": "Bakery",
+    "city": "Nagpur",
+    "address": "85, Raj Nagar, Dignissimos Nagar, Nagpur",
+    "phone": "+91 8260573335",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Modern Ramachandran Collections",
+    "category": "Clothing Store",
+    "city": "Kolkata",
+    "address": "33/068, Din Chowk, Quaerat Nagar, Kolkata",
+    "phone": "+91 7967412875",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Metro Bakery",
+    "category": "Bakery",
+    "city": "Chennai",
+    "address": "H.No. 79, Chacko Ganj, Consequuntur Nagar, Chennai",
+    "phone": "+91 9441775107",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Naik Garments",
+    "category": "Clothing Store",
+    "city": "Lucknow",
+    "address": "31/623, Kata Zila, Voluptatem Nagar, Lucknow",
+    "phone": "+91 9220896400",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "United Electronics",
+    "category": "Electronics Store",
+    "city": "Surat",
+    "address": "24/97, Mangal Zila, Beatae Nagar, Surat",
+    "phone": "+91 8444414373",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Shree Sandhu Fitness Studio",
+    "category": "Gym & Fitness",
+    "city": "Nagpur",
+    "address": "008, Tripathi Path, Cumque Nagar, Nagpur",
+    "phone": "+91 8361533021",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "National Loyal Gadget Hub",
+    "category": "Electronics Store",
+    "city": "Indore",
+    "address": "13/80, Srinivas Nagar, Molestiae Nagar, Indore",
+    "phone": "+91 7842073156",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Star General Store",
+    "category": "Grocery Store",
+    "city": "Chandigarh",
+    "address": "H.No. 41, Sahota Marg, Assumenda Nagar, Chandigarh",
+    "phone": "+91 7246728449",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Prime Ganguly Tutorials",
+    "category": "Education & Coaching",
+    "city": "Nagpur",
+    "address": "97/626, Ray Chowk, Aliquam Nagar, Nagpur",
+    "phone": null,
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Warangal Bistro",
+    "category": "Restaurant",
+    "city": "Chennai",
+    "address": "H.No. 469, Tiwari Ganj, Maxime Nagar, Chennai",
+    "phone": "+91 9454398125",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Nadig Estate Consultants",
+    "category": "Real Estate",
+    "city": "Kolkata",
+    "address": "H.No. 589, Upadhyay Ganj, Sunt Nagar, Kolkata",
+    "phone": "+91 9030183584",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Jehanabad Realty",
+    "category": "Real Estate",
+    "city": "Hyderabad",
+    "address": "24/13, Badal Nagar, Quaerat Nagar, Hyderabad",
+    "phone": "+91 7990295097",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "New Bail Salon",
+    "category": "Salon & Spa",
+    "city": "Bangalore",
+    "address": "52/08, Seshadri Street, Commodi Nagar, Bangalore",
+    "phone": "+91 7380522739",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Golden Sinha Tyre Shop",
+    "category": "Automobile Service",
+    "city": "Bangalore",
+    "address": "343, Batta, Aliquid Nagar, Bangalore",
+    "phone": "+91 9435180804",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Latur Properties",
+    "category": "Real Estate",
+    "city": "Nagpur",
+    "address": "42, Rama Street, Consectetur Nagar, Nagpur",
+    "phone": "+91 9731874139",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Green Dua Bakery",
+    "category": "Bakery",
+    "city": "Chennai",
+    "address": "H.No. 88, Buch Street, Harum Nagar, Chennai",
+    "phone": "+91 8457140947",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "National Sami Unisex Salon",
+    "category": "Salon & Spa",
+    "city": "Surat",
+    "address": "H.No. 75, Sura Road, Modi Nagar, Surat",
+    "phone": null,
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Dhaliwal Apparel Store",
+    "category": "Clothing Store",
+    "city": "Delhi",
+    "address": "H.No. 937, Manda Chowk, Vero Nagar, Delhi",
+    "phone": "+91 8956712799",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Rana Fitness Studio",
+    "category": "Gym & Fitness",
+    "city": "Hyderabad",
+    "address": "318, Borde Ganj, Laboriosam Nagar, Hyderabad",
+    "phone": null,
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Purohit Boutique",
+    "category": "Clothing Store",
+    "city": "Lucknow",
+    "address": "72, Saini Circle, Hic Nagar, Lucknow",
+    "phone": "+91 7483588116",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Royal Sethi Clinic",
+    "category": "Hospital",
+    "city": "Chandigarh",
+    "address": "H.No. 369, Batra Street, Fuga Nagar, Chandigarh",
+    "phone": "+91 7360296646",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Nagar Gadget Hub",
+    "category": "Electronics Store",
+    "city": "Mumbai",
+    "address": "76/296, Khanna Marg, Laboriosam Nagar, Mumbai",
+    "phone": "+91 7051732838",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Sunrise Food Court",
+    "category": "Restaurant",
+    "city": "Bangalore",
+    "address": "37, Chahal Road, Ea Nagar, Bangalore",
+    "phone": "+91 8560568756",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Thaker Auto Care",
+    "category": "Automobile Service",
+    "city": "Lucknow",
+    "address": "74/279, Bajwa Street, Sit Nagar, Lucknow",
+    "phone": "+91 7142096363",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Saharanpur Hospital",
+    "category": "Hospital",
+    "city": "Ahmedabad",
+    "address": "42/262, Bora Road, Ex Nagar, Ahmedabad",
+    "phone": "+91 8396899928",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Shree Tools & Traders",
+    "category": "Hardware Store",
+    "city": "Nagpur",
+    "address": "09/83, Mishra Zila, Delectus Nagar, Nagpur",
+    "phone": "+91 7486018609",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Sunrise Chhabra Multispeciality Hospital",
+    "category": "Hospital",
+    "city": "Lucknow",
+    "address": "39/11, Roy Street, Perspiciatis Nagar, Lucknow",
+    "phone": "+91 8983866387",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Deoghar Supermarket",
+    "category": "Grocery Store",
+    "city": "Delhi",
+    "address": "H.No. 019, Sundaram Road, Est Nagar, Delhi",
+    "phone": "+91 8355954424",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Shree Dhaliwal Confectionery",
+    "category": "Bakery",
+    "city": "Kolkata",
+    "address": "43, Prabhakar Marg, Voluptate Nagar, Kolkata",
+    "phone": "+91 9179443408",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Shree Digital World",
+    "category": "Electronics Store",
+    "city": "Surat",
+    "address": "H.No. 92, Loyal Ganj, Quaerat Nagar, Surat",
+    "phone": "+91 7305466606",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Basu General Store",
+    "category": "Grocery Store",
+    "city": "Nagpur",
+    "address": "22/635, Dugal Zila, Adipisci Nagar, Nagpur",
+    "phone": "+91 8921783608",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Sunrise Shanker Gym",
+    "category": "Gym & Fitness",
+    "city": "Surat",
+    "address": "82/37, Sodhi Path, Repellendus Nagar, Surat",
+    "phone": "+91 9458565435",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Sri Seth Bistro",
+    "category": "Restaurant",
+    "city": "Chennai",
+    "address": "08/973, Goswami Chowk, Dolorem Nagar, Chennai",
+    "phone": null,
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "City Apparel Store",
+    "category": "Clothing Store",
+    "city": "Bangalore",
+    "address": "51/251, Sama Ganj, Corrupti Nagar, Bangalore",
+    "phone": "+91 8822758176",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Bangalore Clinic",
+    "category": "Hospital",
+    "city": "Lucknow",
+    "address": "H.No. 22, Raju, Modi Nagar, Lucknow",
+    "phone": "+91 9514791490",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Metro Upadhyay Academy",
+    "category": "Education & Coaching",
+    "city": "Surat",
+    "address": "91/844, Mander Circle, Voluptates Nagar, Surat",
+    "phone": null,
+    "source": "Justdial"
+  },
+  {
+    "business_name": "United Hayre General Store",
+    "category": "Grocery Store",
+    "city": "Indore",
+    "address": "H.No. 953, Sule, Aspernatur Nagar, Indore",
+    "phone": "+91 7594428776",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Royal Academy",
+    "category": "Education & Coaching",
+    "city": "Kolkata",
+    "address": "H.No. 33, Barad Street, Eius Nagar, Kolkata",
+    "phone": null,
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Golden Kant Apparel Store",
+    "category": "Clothing Store",
+    "city": "Kolkata",
+    "address": "69/498, Mitter Street, Est Nagar, Kolkata",
+    "phone": "+91 8021152517",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Nagi Realty",
+    "category": "Real Estate",
+    "city": "Delhi",
+    "address": "089, Kannan Nagar, Non Nagar, Delhi",
+    "phone": "+91 7163098338",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Kanpur Nursing Home",
+    "category": "Hospital",
+    "city": "Ahmedabad",
+    "address": "426, Sethi Circle, Quam Nagar, Ahmedabad",
+    "phone": "+91 7706377154",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Raipur Gym",
+    "category": "Gym & Fitness",
+    "city": "Kolkata",
+    "address": "04/169, Cheema Ganj, Modi Nagar, Kolkata",
+    "phone": "+91 8010615952",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Rai Bakery",
+    "category": "Bakery",
+    "city": "Lucknow",
+    "address": "68/60, Nair Circle, Placeat Nagar, Lucknow",
+    "phone": "+91 7692127987",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Sasaram Hospital",
+    "category": "Hospital",
+    "city": "Pune",
+    "address": "H.No. 53, Mann Zila, In Nagar, Pune",
+    "phone": "+91 7575726932",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "National Devan Motors",
+    "category": "Automobile Service",
+    "city": "Nagpur",
+    "address": "H.No. 482, Mahajan Ganj, Earum Nagar, Nagpur",
+    "phone": null,
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Golden Kitchen",
+    "category": "Restaurant",
+    "city": "Kolkata",
+    "address": "25/35, Chatterjee Path, Voluptatem Nagar, Kolkata",
+    "phone": "+91 8886666267",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Sunrise Buch Confectionery",
+    "category": "Bakery",
+    "city": "Nagpur",
+    "address": "01/35, Borah Zila, Perspiciatis Nagar, Nagpur",
+    "phone": null,
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Prime Wali CrossFit Box",
+    "category": "Gym & Fitness",
+    "city": "Bangalore",
+    "address": "89/464, Srivastava Nagar, Officia Nagar, Bangalore",
+    "phone": null,
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Sunrise Collections",
+    "category": "Clothing Store",
+    "city": "Kolkata",
+    "address": "60/643, Kale Nagar, Architecto Nagar, Kolkata",
+    "phone": "+91 8016754500",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Shree Fitness Studio",
+    "category": "Gym & Fitness",
+    "city": "Indore",
+    "address": "84, Chanda Zila, Vitae Nagar, Indore",
+    "phone": "+91 7635355793",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "City Supermarket",
+    "category": "Grocery Store",
+    "city": "Chandigarh",
+    "address": "H.No. 497, Khare Marg, Dolores Nagar, Chandigarh",
+    "phone": null,
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Star Mobile Store",
+    "category": "Electronics Store",
+    "city": "Lucknow",
+    "address": "48/218, Roy Marg, Soluta Nagar, Lucknow",
+    "phone": "+91 9532492306",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Anantapur Building Materials",
+    "category": "Hardware Store",
+    "city": "Indore",
+    "address": "H.No. 508, Bal Ganj, Commodi Nagar, Indore",
+    "phone": "+91 9890283989",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Prime Mittal Institute",
+    "category": "Education & Coaching",
+    "city": "Lucknow",
+    "address": "21, Natt Nagar, Aliquam Nagar, Lucknow",
+    "phone": "+91 7223771462",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Metro Institute",
+    "category": "Education & Coaching",
+    "city": "Chennai",
+    "address": "014, Sandhu Chowk, Aut Nagar, Chennai",
+    "phone": "+91 7243150685",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Modern Mukhopadhyay Hardware",
+    "category": "Hardware Store",
+    "city": "Mumbai",
+    "address": "776, Misra Chowk, Adipisci Nagar, Mumbai",
+    "phone": null,
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Golden Builders",
+    "category": "Real Estate",
+    "city": "Lucknow",
+    "address": "H.No. 50, Ben Circle, Minima Nagar, Lucknow",
+    "phone": "+91 9653684928",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Barad Collections",
+    "category": "Clothing Store",
+    "city": "Pune",
+    "address": "74/89, Sarkar Nagar, Facilis Nagar, Pune",
+    "phone": "+91 8476223566",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Venkataraman Supermarket",
+    "category": "Grocery Store",
+    "city": "Delhi",
+    "address": "H.No. 426, Solanki Street, Amet Nagar, Delhi",
+    "phone": "+91 8439878690",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Modern Bora Estate Consultants",
+    "category": "Real Estate",
+    "city": "Bangalore",
+    "address": "782, Kapur Street, Animi Nagar, Bangalore",
+    "phone": "+91 9537754350",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Shree Bava Estate Consultants",
+    "category": "Real Estate",
+    "city": "Mumbai",
+    "address": "821, Kalla Chowk, Vel Nagar, Mumbai",
+    "phone": null,
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Raja Cake Shop",
+    "category": "Bakery",
+    "city": "Chennai",
+    "address": "H.No. 766, Andra Nagar, Fugiat Nagar, Chennai",
+    "phone": "+91 8909596980",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Royal CrossFit Box",
+    "category": "Gym & Fitness",
+    "city": "Chennai",
+    "address": "32, Prashad Chowk, Velit Nagar, Chennai",
+    "phone": "+91 8234394343",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Secunderabad Electronics",
+    "category": "Electronics Store",
+    "city": "Surat",
+    "address": "H.No. 05, Ravi Circle, Vero Nagar, Surat",
+    "phone": "+91 7059757526",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Madanapalle Gadget Hub",
+    "category": "Electronics Store",
+    "city": "Hyderabad",
+    "address": "046, Sura Chowk, Eaque Nagar, Hyderabad",
+    "phone": "+91 7450730308",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "National Hospital",
+    "category": "Hospital",
+    "city": "Chandigarh",
+    "address": "36, Mander Path, Eligendi Nagar, Chandigarh",
+    "phone": "+91 9871791006",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Toor Properties",
+    "category": "Real Estate",
+    "city": "Kolkata",
+    "address": "01/952, Datta Nagar, Reiciendis Nagar, Kolkata",
+    "phone": "+91 9526791885",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Sunrise Ravi Kirana Store",
+    "category": "Grocery Store",
+    "city": "Ahmedabad",
+    "address": "277, Wadhwa Nagar, Nostrum Nagar, Ahmedabad",
+    "phone": "+91 7778368222",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Pant Nursing Home",
+    "category": "Hospital",
+    "city": "Indore",
+    "address": "86/368, Mohanty Zila, Esse Nagar, Indore",
+    "phone": "+91 9649671474",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Golden Sarraf CrossFit Box",
+    "category": "Gym & Fitness",
+    "city": "Surat",
+    "address": "59, Dhillon Street, Sed Nagar, Surat",
+    "phone": "+91 8647979135",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Dave Mobile Store",
+    "category": "Electronics Store",
+    "city": "Chandigarh",
+    "address": "27, Prabhu Path, Excepturi Nagar, Chandigarh",
+    "phone": "+91 7170994040",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Green Gym",
+    "category": "Gym & Fitness",
+    "city": "Jaipur",
+    "address": "H.No. 078, Butala Street, Ab Nagar, Jaipur",
+    "phone": "+91 9500531012",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Ajmer Building Materials",
+    "category": "Hardware Store",
+    "city": "Bhopal",
+    "address": "272, Mannan Street, Laboriosam Nagar, Bhopal",
+    "phone": null,
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "United Tools & Traders",
+    "category": "Hardware Store",
+    "city": "Bhopal",
+    "address": "H.No. 17, Sastry Road, Excepturi Nagar, Bhopal",
+    "phone": "+91 8299175799",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Dora Fashion",
+    "category": "Clothing Store",
+    "city": "Kolkata",
+    "address": "203, Saraf Zila, Saepe Nagar, Kolkata",
+    "phone": null,
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Manne General Store",
+    "category": "Grocery Store",
+    "city": "Surat",
+    "address": "00, Kala Circle, Voluptatem Nagar, Surat",
+    "phone": null,
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Durg Hardware",
+    "category": "Hardware Store",
+    "city": "Nagpur",
+    "address": "H.No. 109, Sarkar Zila, Doloribus Nagar, Nagpur",
+    "phone": "+91 7017220384",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Junagadh Clinic",
+    "category": "Hospital",
+    "city": "Hyderabad",
+    "address": "82/626, Dua Circle, Corrupti Nagar, Hyderabad",
+    "phone": null,
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Jani Fashion",
+    "category": "Clothing Store",
+    "city": "Chennai",
+    "address": "57/27, Dhar Ganj, Explicabo Nagar, Chennai",
+    "phone": "+91 9601491633",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Metro Beauty Parlour",
+    "category": "Salon & Spa",
+    "city": "Delhi",
+    "address": "38, Murthy Ganj, Nesciunt Nagar, Delhi",
+    "phone": "+91 8884341711",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "New Nanda Digital World",
+    "category": "Electronics Store",
+    "city": "Chennai",
+    "address": "H.No. 919, Sharaf Road, Saepe Nagar, Chennai",
+    "phone": "+91 8365034551",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Shree Institute",
+    "category": "Education & Coaching",
+    "city": "Delhi",
+    "address": "98/024, Chaudhry Ganj, Voluptas Nagar, Delhi",
+    "phone": "+91 8540515706",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Green Cake Shop",
+    "category": "Bakery",
+    "city": "Pune",
+    "address": "H.No. 78, Garde Circle, Non Nagar, Pune",
+    "phone": "+91 7221355193",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Star Sandhu Kirana Store",
+    "category": "Grocery Store",
+    "city": "Surat",
+    "address": "395, Patel Zila, Cupiditate Nagar, Surat",
+    "phone": null,
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Vijayanagaram Motors",
+    "category": "Automobile Service",
+    "city": "Pune",
+    "address": "H.No. 827, Wali Street, Sint Nagar, Pune",
+    "phone": "+91 8568092802",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "New Suri Digital World",
+    "category": "Electronics Store",
+    "city": "Delhi",
+    "address": "953, Kamdar Chowk, Vel Nagar, Delhi",
+    "phone": "+91 9592336144",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Bijapur Health Club",
+    "category": "Gym & Fitness",
+    "city": "Bhopal",
+    "address": "70/477, Ganesan Chowk, Earum Nagar, Bhopal",
+    "phone": "+91 8779472049",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "City Bhalla Food Court",
+    "category": "Restaurant",
+    "city": "Indore",
+    "address": "H.No. 732, Garde Marg, At Nagar, Indore",
+    "phone": "+91 9558616265",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Star Mitter Gym",
+    "category": "Gym & Fitness",
+    "city": "Chennai",
+    "address": "H.No. 404, Rao Chowk, Iure Nagar, Chennai",
+    "phone": "+91 8310767637",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Nizamabad CrossFit Box",
+    "category": "Gym & Fitness",
+    "city": "Bangalore",
+    "address": "66/615, Hayer, Rem Nagar, Bangalore",
+    "phone": "+91 9612578062",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Ujjain Beauty Parlour",
+    "category": "Salon & Spa",
+    "city": "Nagpur",
+    "address": "03, Chowdhury Zila, Distinctio Nagar, Nagpur",
+    "phone": "+91 9694633652",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Shree Puri Hospital",
+    "category": "Hospital",
+    "city": "Pune",
+    "address": "548, Gaba Road, Quibusdam Nagar, Pune",
+    "phone": "+91 8004368447",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Purnia Supermarket",
+    "category": "Grocery Store",
+    "city": "Kolkata",
+    "address": "H.No. 30, Sha Zila, Dolorum Nagar, Kolkata",
+    "phone": "+91 7138756210",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Star Confectionery",
+    "category": "Bakery",
+    "city": "Chennai",
+    "address": "H.No. 17, Chad Chowk, Consequatur Nagar, Chennai",
+    "phone": null,
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Rao Confectionery",
+    "category": "Bakery",
+    "city": "Pune",
+    "address": "79/28, Walia Chowk, Aut Nagar, Pune",
+    "phone": "+91 7467889635",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Bali Hardware",
+    "category": "Hardware Store",
+    "city": "Mumbai",
+    "address": "29, Dada, Maiores Nagar, Mumbai",
+    "phone": "+91 8200357467",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Danapur Properties",
+    "category": "Real Estate",
+    "city": "Mumbai",
+    "address": "154, Mangat, Nobis Nagar, Mumbai",
+    "phone": "+91 8219068188",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Sunrise Sarraf Estate Consultants",
+    "category": "Real Estate",
+    "city": "Bangalore",
+    "address": "354, Pandey Marg, Repellendus Nagar, Bangalore",
+    "phone": "+91 7817924869",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Kanpur Mart",
+    "category": "Grocery Store",
+    "city": "Bangalore",
+    "address": "97/11, Dhar Chowk, Ad Nagar, Bangalore",
+    "phone": "+91 7385844311",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Metro Sahota Supermarket",
+    "category": "Grocery Store",
+    "city": "Ahmedabad",
+    "address": "79, Ranganathan Circle, Aspernatur Nagar, Ahmedabad",
+    "phone": "+91 8609536237",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Raja Electronics",
+    "category": "Electronics Store",
+    "city": "Chandigarh",
+    "address": "84, Rajan Nagar, Officia Nagar, Chandigarh",
+    "phone": "+91 8458521506",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Green Health Club",
+    "category": "Gym & Fitness",
+    "city": "Surat",
+    "address": "H.No. 03, Mishra Road, Optio Nagar, Surat",
+    "phone": "+91 7951449315",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Star Biswas Supermarket",
+    "category": "Grocery Store",
+    "city": "Nagpur",
+    "address": "H.No. 466, Kulkarni Marg, Laborum Nagar, Nagpur",
+    "phone": "+91 7397636342",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "New Kurian Apparel Store",
+    "category": "Clothing Store",
+    "city": "Indore",
+    "address": "01/08, Dua Chowk, Doloremque Nagar, Indore",
+    "phone": "+91 8208871263",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Shree Pai Electronics",
+    "category": "Electronics Store",
+    "city": "Lucknow",
+    "address": "96, Kale Zila, Ipsam Nagar, Lucknow",
+    "phone": "+91 9349272739",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Prime Cake Shop",
+    "category": "Bakery",
+    "city": "Indore",
+    "address": "66, Kanda Circle, Deleniti Nagar, Indore",
+    "phone": null,
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Golden Soman Tutorials",
+    "category": "Education & Coaching",
+    "city": "Delhi",
+    "address": "64, Kalla Road, Aspernatur Nagar, Delhi",
+    "phone": null,
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Warrior Coaching Classes",
+    "category": "Education & Coaching",
+    "city": "Lucknow",
+    "address": "H.No. 935, Munshi Circle, Odit Nagar, Lucknow",
+    "phone": "+91 9984217263",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Prasad Car Service Center",
+    "category": "Automobile Service",
+    "city": "Bangalore",
+    "address": "102, Toor Chowk, Excepturi Nagar, Bangalore",
+    "phone": "+91 9324339552",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Prime Car Service Center",
+    "category": "Automobile Service",
+    "city": "Bhopal",
+    "address": "223, Goda Road, Vitae Nagar, Bhopal",
+    "phone": "+91 9080982199",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Metro Gadget Hub",
+    "category": "Electronics Store",
+    "city": "Surat",
+    "address": "39, Gour Zila, Sint Nagar, Surat",
+    "phone": "+91 7552587569",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Prime Gadget Hub",
+    "category": "Electronics Store",
+    "city": "Bangalore",
+    "address": "43, Sachar Chowk, Culpa Nagar, Bangalore",
+    "phone": "+91 7092920646",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Shere Institute",
+    "category": "Education & Coaching",
+    "city": "Indore",
+    "address": "862, Misra Street, Quas Nagar, Indore",
+    "phone": "+91 8365091016",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "National Nagar Food Court",
+    "category": "Restaurant",
+    "city": "Ahmedabad",
+    "address": "678, Bail Circle, Sunt Nagar, Ahmedabad",
+    "phone": "+91 7989973300",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Golden Institute",
+    "category": "Education & Coaching",
+    "city": "Kolkata",
+    "address": "140, Gulati Zila, Animi Nagar, Kolkata",
+    "phone": "+91 7517967619",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Chhabra Hardware",
+    "category": "Hardware Store",
+    "city": "Ahmedabad",
+    "address": "505, Tripathi Chowk, Autem Nagar, Ahmedabad",
+    "phone": "+91 9353951853",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Star Chopra Fitness Studio",
+    "category": "Gym & Fitness",
+    "city": "Kolkata",
+    "address": "168, Mahajan Nagar, Dolore Nagar, Kolkata",
+    "phone": "+91 7347951827",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Tak Tools & Traders",
+    "category": "Hardware Store",
+    "city": "Delhi",
+    "address": "H.No. 014, Brahmbhatt Chowk, Earum Nagar, Delhi",
+    "phone": null,
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Sha Nursing Home",
+    "category": "Hospital",
+    "city": "Kolkata",
+    "address": "05/98, Verma, Omnis Nagar, Kolkata",
+    "phone": "+91 8892950988",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Golden Ghose Digital World",
+    "category": "Electronics Store",
+    "city": "Ahmedabad",
+    "address": "H.No. 037, Chanda Ganj, Aspernatur Nagar, Ahmedabad",
+    "phone": "+91 7295061543",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Metro Khare Hardware",
+    "category": "Hardware Store",
+    "city": "Hyderabad",
+    "address": "09/83, Verma Street, Sint Nagar, Hyderabad",
+    "phone": null,
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Ambattur Building Materials",
+    "category": "Hardware Store",
+    "city": "Lucknow",
+    "address": "H.No. 794, Balasubramanian Street, Magnam Nagar, Lucknow",
+    "phone": "+91 7026724089",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Green Subramaniam Gadget Hub",
+    "category": "Electronics Store",
+    "city": "Bhopal",
+    "address": "69/084, Kalla Chowk, Dolorem Nagar, Bhopal",
+    "phone": "+91 8199115930",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "City Walla Bistro",
+    "category": "Restaurant",
+    "city": "Lucknow",
+    "address": "54, Mangat Ganj, Vitae Nagar, Lucknow",
+    "phone": "+91 7240960639",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Sri Building Materials",
+    "category": "Hardware Store",
+    "city": "Indore",
+    "address": "90/689, Sama Street, Odit Nagar, Indore",
+    "phone": null,
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "National Sami Cake Shop",
+    "category": "Bakery",
+    "city": "Pune",
+    "address": "867, Nadig Street, Qui Nagar, Pune",
+    "phone": "+91 7652288966",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "New Bakery",
+    "category": "Bakery",
+    "city": "Jaipur",
+    "address": "901, Wadhwa Nagar, Ex Nagar, Jaipur",
+    "phone": null,
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Sagar Tools & Traders",
+    "category": "Hardware Store",
+    "city": "Jaipur",
+    "address": "64, Goyal Path, Nobis Nagar, Jaipur",
+    "phone": "+91 9008951750",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Prime Chand Confectionery",
+    "category": "Bakery",
+    "city": "Lucknow",
+    "address": "H.No. 622, Sharma Street, Ad Nagar, Lucknow",
+    "phone": "+91 8662376809",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Bidhannagar Building Materials",
+    "category": "Hardware Store",
+    "city": "Nagpur",
+    "address": "30/797, Batta Chowk, Eius Nagar, Nagpur",
+    "phone": "+91 8207053416",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Sri Grooming Studio",
+    "category": "Salon & Spa",
+    "city": "Kolkata",
+    "address": "H.No. 400, Dayal Marg, Tempore Nagar, Kolkata",
+    "phone": "+91 7870095929",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Bareilly Realty",
+    "category": "Real Estate",
+    "city": "Hyderabad",
+    "address": "48/457, Shroff Circle, Temporibus Nagar, Hyderabad",
+    "phone": "+91 9061191230",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "New Mobile Store",
+    "category": "Electronics Store",
+    "city": "Chandigarh",
+    "address": "H.No. 656, Chandran Road, Consequuntur Nagar, Chandigarh",
+    "phone": "+91 8445151116",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Siwan Mobile Store",
+    "category": "Electronics Store",
+    "city": "Kolkata",
+    "address": "34/13, Sha Circle, Molestiae Nagar, Kolkata",
+    "phone": "+91 9411118163",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "National Barad Mobile Store",
+    "category": "Electronics Store",
+    "city": "Jaipur",
+    "address": "H.No. 637, Madan Marg, Fugiat Nagar, Jaipur",
+    "phone": "+91 8567578875",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "United Suri CrossFit Box",
+    "category": "Gym & Fitness",
+    "city": "Bangalore",
+    "address": "51/372, Bedi Chowk, Deleniti Nagar, Bangalore",
+    "phone": "+91 9214699226",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Brar Mart",
+    "category": "Grocery Store",
+    "city": "Chennai",
+    "address": "H.No. 115, Swamy Street, Modi Nagar, Chennai",
+    "phone": "+91 7978139473",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Mango Clinic",
+    "category": "Hospital",
+    "city": "Nagpur",
+    "address": "54/313, Madan Circle, Aut Nagar, Nagpur",
+    "phone": "+91 8142983464",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Baranagar Hospital",
+    "category": "Hospital",
+    "city": "Chennai",
+    "address": "16/91, Chaudhry Circle, Quibusdam Nagar, Chennai",
+    "phone": "+91 8292855237",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Green Multispeciality Hospital",
+    "category": "Hospital",
+    "city": "Mumbai",
+    "address": "32/277, Kalita Marg, Odio Nagar, Mumbai",
+    "phone": "+91 8449595979",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "City Viswanathan Supermarket",
+    "category": "Grocery Store",
+    "city": "Ahmedabad",
+    "address": "45/32, Sangha Road, Corporis Nagar, Ahmedabad",
+    "phone": "+91 9281245601",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Johal Grooming Studio",
+    "category": "Salon & Spa",
+    "city": "Lucknow",
+    "address": "99/117, Mallick Road, Porro Nagar, Lucknow",
+    "phone": null,
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "New Boutique",
+    "category": "Clothing Store",
+    "city": "Surat",
+    "address": "943, Bal Street, Magni Nagar, Surat",
+    "phone": "+91 9350671918",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Wason Coaching Classes",
+    "category": "Education & Coaching",
+    "city": "Indore",
+    "address": "H.No. 78, Kara Street, Molestias Nagar, Indore",
+    "phone": "+91 9885772350",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Modern Varughese Institute",
+    "category": "Education & Coaching",
+    "city": "Hyderabad",
+    "address": "55/944, Vala Marg, Occaecati Nagar, Hyderabad",
+    "phone": "+91 9975121725",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Borde Realty",
+    "category": "Real Estate",
+    "city": "Hyderabad",
+    "address": "282, Agate Marg, Molestiae Nagar, Hyderabad",
+    "phone": "+91 9744633040",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Royal Boase Cake Shop",
+    "category": "Bakery",
+    "city": "Indore",
+    "address": "08/46, Sundaram Road, Sapiente Nagar, Indore",
+    "phone": "+91 7030349110",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Siwan Estate Consultants",
+    "category": "Real Estate",
+    "city": "Delhi",
+    "address": "92/238, De Marg, Veniam Nagar, Delhi",
+    "phone": "+91 8780278723",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Solanki Digital World",
+    "category": "Electronics Store",
+    "city": "Chandigarh",
+    "address": "H.No. 860, More Ganj, Aut Nagar, Chandigarh",
+    "phone": "+91 8083531298",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Bakshi Tools & Traders",
+    "category": "Hardware Store",
+    "city": "Surat",
+    "address": "H.No. 59, Dugal Road, Explicabo Nagar, Surat",
+    "phone": null,
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Bihar Sharif Clinic",
+    "category": "Hospital",
+    "city": "Lucknow",
+    "address": "34, Wali Zila, Quis Nagar, Lucknow",
+    "phone": "+91 8688452982",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Apte Bakery",
+    "category": "Bakery",
+    "city": "Surat",
+    "address": "79, Chahal Circle, Quod Nagar, Surat",
+    "phone": "+91 7812810895",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Star Chanda Cake Shop",
+    "category": "Bakery",
+    "city": "Hyderabad",
+    "address": "753, Raju Ganj, Illo Nagar, Hyderabad",
+    "phone": "+91 7989486344",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Classic Kamdar Estate Consultants",
+    "category": "Real Estate",
+    "city": "Mumbai",
+    "address": "64/281, Shroff Marg, Eum Nagar, Mumbai",
+    "phone": "+91 7203597528",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Sunrise Mangat Hardware",
+    "category": "Hardware Store",
+    "city": "Chennai",
+    "address": "H.No. 08, Jain Zila, Occaecati Nagar, Chennai",
+    "phone": "+91 9092948671",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Tiruppur Properties",
+    "category": "Real Estate",
+    "city": "Hyderabad",
+    "address": "33/837, Virk Marg, Vel Nagar, Hyderabad",
+    "phone": "+91 9450189395",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Aizawl Confectionery",
+    "category": "Bakery",
+    "city": "Nagpur",
+    "address": "681, Tiwari Nagar, Dolorem Nagar, Nagpur",
+    "phone": "+91 9627997044",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Prime Collections",
+    "category": "Clothing Store",
+    "city": "Surat",
+    "address": "53/445, Master Chowk, Voluptas Nagar, Surat",
+    "phone": "+91 8730757419",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Lall Realty",
+    "category": "Real Estate",
+    "city": "Delhi",
+    "address": "H.No. 106, Tripathi Marg, Natus Nagar, Delhi",
+    "phone": "+91 7491031566",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Mahal Auto Care",
+    "category": "Automobile Service",
+    "city": "Ahmedabad",
+    "address": "H.No. 04, Chopra Path, Accusantium Nagar, Ahmedabad",
+    "phone": "+91 8601721919",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Acharya Hardware",
+    "category": "Hardware Store",
+    "city": "Indore",
+    "address": "51, Bala Ganj, Autem Nagar, Indore",
+    "phone": "+91 8496883912",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Green Car Service Center",
+    "category": "Automobile Service",
+    "city": "Ahmedabad",
+    "address": "782, Pai Zila, Consequuntur Nagar, Ahmedabad",
+    "phone": "+91 9675310395",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Indore Fashion",
+    "category": "Clothing Store",
+    "city": "Lucknow",
+    "address": "909, Dani Chowk, Aperiam Nagar, Lucknow",
+    "phone": "+91 7208980931",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "New Batta Beauty Parlour",
+    "category": "Salon & Spa",
+    "city": "Bhopal",
+    "address": "00/128, Dugar Zila, Quia Nagar, Bhopal",
+    "phone": "+91 9519727750",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Dehri Mart",
+    "category": "Grocery Store",
+    "city": "Surat",
+    "address": "H.No. 237, Borde Nagar, Quae Nagar, Surat",
+    "phone": "+91 9971259479",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Royal Gala Grooming Studio",
+    "category": "Salon & Spa",
+    "city": "Surat",
+    "address": "00/091, Tella Chowk, Provident Nagar, Surat",
+    "phone": null,
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Bhat Bakery",
+    "category": "Bakery",
+    "city": "Jaipur",
+    "address": "H.No. 739, Chaudhry Zila, Dicta Nagar, Jaipur",
+    "phone": "+91 9477812979",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Arrah Building Materials",
+    "category": "Hardware Store",
+    "city": "Surat",
+    "address": "43/780, Menon Road, Ullam Nagar, Surat",
+    "phone": "+91 9697940102",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Chandra Hardware",
+    "category": "Hardware Store",
+    "city": "Pune",
+    "address": "32/153, Dyal Street, Laudantium Nagar, Pune",
+    "phone": "+91 9375724790",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Murthy Academy",
+    "category": "Education & Coaching",
+    "city": "Kolkata",
+    "address": "H.No. 426, Balakrishnan Path, Quibusdam Nagar, Kolkata",
+    "phone": null,
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Classic Bistro",
+    "category": "Restaurant",
+    "city": "Ahmedabad",
+    "address": "H.No. 280, Mohanty Ganj, Rem Nagar, Ahmedabad",
+    "phone": "+91 7144962725",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Star Boutique",
+    "category": "Clothing Store",
+    "city": "Jaipur",
+    "address": "H.No. 36, Kaul Street, Ipsa Nagar, Jaipur",
+    "phone": null,
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Modern Parsa Collections",
+    "category": "Clothing Store",
+    "city": "Chandigarh",
+    "address": "57, Borra Zila, Exercitationem Nagar, Chandigarh",
+    "phone": "+91 9871328777",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Sri Lad Tyre Shop",
+    "category": "Automobile Service",
+    "city": "Hyderabad",
+    "address": "74/09, Char, Iure Nagar, Hyderabad",
+    "phone": null,
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Bhilai Supermarket",
+    "category": "Grocery Store",
+    "city": "Bhopal",
+    "address": "H.No. 477, Vaidya Chowk, Consequuntur Nagar, Bhopal",
+    "phone": "+91 7153655143",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Raichur Institute",
+    "category": "Education & Coaching",
+    "city": "Kolkata",
+    "address": "H.No. 049, Radhakrishnan Zila, Tempora Nagar, Kolkata",
+    "phone": "+91 7982659343",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Venkataraman Motors",
+    "category": "Automobile Service",
+    "city": "Ahmedabad",
+    "address": "H.No. 23, Sekhon Circle, Incidunt Nagar, Ahmedabad",
+    "phone": "+91 9318528920",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Padmanabhan Restaurant",
+    "category": "Restaurant",
+    "city": "Jaipur",
+    "address": "H.No. 583, Wable Ganj, Nemo Nagar, Jaipur",
+    "phone": "+91 7835536651",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Prime Maharaj Tutorials",
+    "category": "Education & Coaching",
+    "city": "Delhi",
+    "address": "241, Wason Chowk, Atque Nagar, Delhi",
+    "phone": null,
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Sunrise Garments",
+    "category": "Clothing Store",
+    "city": "Mumbai",
+    "address": "H.No. 71, Dugar, Natus Nagar, Mumbai",
+    "phone": "+91 7616587015",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Padmanabhan Coaching Classes",
+    "category": "Education & Coaching",
+    "city": "Jaipur",
+    "address": "431, Majumdar, Ipsum Nagar, Jaipur",
+    "phone": "+91 8091049739",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Green Boutique",
+    "category": "Clothing Store",
+    "city": "Bhopal",
+    "address": "20/29, Memon, Ut Nagar, Bhopal",
+    "phone": "+91 9471772773",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Gupta Supermarket",
+    "category": "Grocery Store",
+    "city": "Lucknow",
+    "address": "H.No. 82, Sethi Chowk, Saepe Nagar, Lucknow",
+    "phone": "+91 9541247101",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Modern Choudhary Building Materials",
+    "category": "Hardware Store",
+    "city": "Jaipur",
+    "address": "H.No. 546, Mutti Path, Consequatur Nagar, Jaipur",
+    "phone": "+91 8680375179",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Star Pingle Beauty Parlour",
+    "category": "Salon & Spa",
+    "city": "Indore",
+    "address": "11/39, Zachariah Marg, Ratione Nagar, Indore",
+    "phone": "+91 8214751015",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Sathe Dhaba",
+    "category": "Restaurant",
+    "city": "Lucknow",
+    "address": "77/60, Wali Ganj, Necessitatibus Nagar, Lucknow",
+    "phone": null,
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Tak Builders",
+    "category": "Real Estate",
+    "city": "Lucknow",
+    "address": "195, Parmar, Assumenda Nagar, Lucknow",
+    "phone": "+91 7753759786",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Classic Raj Collections",
+    "category": "Clothing Store",
+    "city": "Ahmedabad",
+    "address": "920, Dugar Road, Quibusdam Nagar, Ahmedabad",
+    "phone": "+91 9692174044",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Peri Tutorials",
+    "category": "Education & Coaching",
+    "city": "Nagpur",
+    "address": "99/989, Nath Chowk, Sapiente Nagar, Nagpur",
+    "phone": "+91 8154032185",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Royal Mart",
+    "category": "Grocery Store",
+    "city": "Jaipur",
+    "address": "H.No. 127, Bandi Marg, A Nagar, Jaipur",
+    "phone": "+91 9749419742",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Walia Kitchen",
+    "category": "Restaurant",
+    "city": "Indore",
+    "address": "404, Bassi Street, Eos Nagar, Indore",
+    "phone": "+91 7758318908",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Khammam Mobile Store",
+    "category": "Electronics Store",
+    "city": "Mumbai",
+    "address": "81/41, Sekhon Nagar, Culpa Nagar, Mumbai",
+    "phone": "+91 9024593588",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Rampur Builders",
+    "category": "Real Estate",
+    "city": "Bhopal",
+    "address": "H.No. 27, Gole Ganj, Amet Nagar, Bhopal",
+    "phone": null,
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "New Babu Auto Care",
+    "category": "Automobile Service",
+    "city": "Kolkata",
+    "address": "32/15, Nair Nagar, Sapiente Nagar, Kolkata",
+    "phone": "+91 7939412246",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Suresh Mart",
+    "category": "Grocery Store",
+    "city": "Surat",
+    "address": "H.No. 75, Thaker Road, Nostrum Nagar, Surat",
+    "phone": null,
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "City Dhar Motors",
+    "category": "Automobile Service",
+    "city": "Bangalore",
+    "address": "H.No. 208, Mangal Street, Nisi Nagar, Bangalore",
+    "phone": "+91 7875962022",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Tandon CrossFit Box",
+    "category": "Gym & Fitness",
+    "city": "Kolkata",
+    "address": "681, Rana Path, Cumque Nagar, Kolkata",
+    "phone": "+91 7740049318",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Mau Salon",
+    "category": "Salon & Spa",
+    "city": "Surat",
+    "address": "96, Contractor Circle, Repudiandae Nagar, Surat",
+    "phone": "+91 8811072390",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Nagaon Coaching Classes",
+    "category": "Education & Coaching",
+    "city": "Mumbai",
+    "address": "67/434, Ghosh Zila, Aut Nagar, Mumbai",
+    "phone": "+91 9113253420",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "United Grooming Studio",
+    "category": "Salon & Spa",
+    "city": "Bhopal",
+    "address": "41/57, Ganesan Marg, Quidem Nagar, Bhopal",
+    "phone": "+91 9953284289",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Classic Chadha Hospital",
+    "category": "Hospital",
+    "city": "Mumbai",
+    "address": "44, Srinivasan Marg, Veniam Nagar, Mumbai",
+    "phone": "+91 8846596259",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Maharaj Gadget Hub",
+    "category": "Electronics Store",
+    "city": "Bhopal",
+    "address": "51, Ben Chowk, Placeat Nagar, Bhopal",
+    "phone": "+91 9464962205",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Kota Clinic",
+    "category": "Hospital",
+    "city": "Bangalore",
+    "address": "41/082, Ganesh Street, Doloremque Nagar, Bangalore",
+    "phone": "+91 8771353480",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "National Sarma Kirana Store",
+    "category": "Grocery Store",
+    "city": "Bangalore",
+    "address": "47/02, Bhasin Nagar, Dignissimos Nagar, Bangalore",
+    "phone": null,
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Mahbubnagar Fashion",
+    "category": "Clothing Store",
+    "city": "Chandigarh",
+    "address": "33/377, Chakraborty Street, Praesentium Nagar, Chandigarh",
+    "phone": "+91 8069413883",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Kurian Nursing Home",
+    "category": "Hospital",
+    "city": "Indore",
+    "address": "H.No. 35, Nadig Nagar, Dolor Nagar, Indore",
+    "phone": "+91 8230166603",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Shree Wali Tutorials",
+    "category": "Education & Coaching",
+    "city": "Lucknow",
+    "address": "H.No. 70, Naidu Circle, Enim Nagar, Lucknow",
+    "phone": "+91 9336719634",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Gour Nursing Home",
+    "category": "Hospital",
+    "city": "Bangalore",
+    "address": "54/46, Sama Circle, Sapiente Nagar, Bangalore",
+    "phone": "+91 8037657277",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Golden Thaman Unisex Salon",
+    "category": "Salon & Spa",
+    "city": "Mumbai",
+    "address": "67/440, Parsa Ganj, Rerum Nagar, Mumbai",
+    "phone": "+91 7334927367",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Bhilwara Digital World",
+    "category": "Electronics Store",
+    "city": "Kolkata",
+    "address": "693, Prabhu Circle, Velit Nagar, Kolkata",
+    "phone": null,
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Metro Shukla Gym",
+    "category": "Gym & Fitness",
+    "city": "Jaipur",
+    "address": "982, Johal Nagar, Culpa Nagar, Jaipur",
+    "phone": "+91 7040448253",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Pillay Bakery",
+    "category": "Bakery",
+    "city": "Indore",
+    "address": "H.No. 132, Pathak Marg, Necessitatibus Nagar, Indore",
+    "phone": "+91 7555699825",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Sri Nazareth Gadget Hub",
+    "category": "Electronics Store",
+    "city": "Bangalore",
+    "address": "554, Sabharwal Chowk, Alias Nagar, Bangalore",
+    "phone": "+91 7207331916",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Golden Multispeciality Hospital",
+    "category": "Hospital",
+    "city": "Kolkata",
+    "address": "H.No. 39, Bal Chowk, Soluta Nagar, Kolkata",
+    "phone": "+91 7808091924",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Golden Properties",
+    "category": "Real Estate",
+    "city": "Lucknow",
+    "address": "25/79, Tak Zila, Possimus Nagar, Lucknow",
+    "phone": null,
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Sunrise Vasa Confectionery",
+    "category": "Bakery",
+    "city": "Pune",
+    "address": "964, Guha Chowk, Quidem Nagar, Pune",
+    "phone": "+91 8411095332",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Mutti Gadget Hub",
+    "category": "Electronics Store",
+    "city": "Chennai",
+    "address": "472, Mital Path, Iure Nagar, Chennai",
+    "phone": "+91 7582062198",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Zachariah Nursing Home",
+    "category": "Hospital",
+    "city": "Nagpur",
+    "address": "23/518, Shan Road, Occaecati Nagar, Nagpur",
+    "phone": "+91 7918461502",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Dada Grooming Studio",
+    "category": "Salon & Spa",
+    "city": "Bhopal",
+    "address": "69/72, Madan Road, Minus Nagar, Bhopal",
+    "phone": "+91 8802513527",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Golden Ram Hardware",
+    "category": "Hardware Store",
+    "city": "Nagpur",
+    "address": "H.No. 829, Krishnamurthy Road, Nemo Nagar, Nagpur",
+    "phone": "+91 7226663627",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Sethi Building Materials",
+    "category": "Hardware Store",
+    "city": "Bangalore",
+    "address": "H.No. 21, Shroff Chowk, Temporibus Nagar, Bangalore",
+    "phone": "+91 7505065460",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Nanded Grooming Studio",
+    "category": "Salon & Spa",
+    "city": "Ahmedabad",
+    "address": "002, Srinivas Zila, Necessitatibus Nagar, Ahmedabad",
+    "phone": "+91 9849664827",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Green Cafe",
+    "category": "Restaurant",
+    "city": "Indore",
+    "address": "68/22, Kakar Path, Illo Nagar, Indore",
+    "phone": null,
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Royal Institute",
+    "category": "Education & Coaching",
+    "city": "Surat",
+    "address": "H.No. 169, Sahni Circle, Vitae Nagar, Surat",
+    "phone": "+91 9113698797",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Ratlam Cake Shop",
+    "category": "Bakery",
+    "city": "Indore",
+    "address": "50/01, Majumdar Street, Nemo Nagar, Indore",
+    "phone": null,
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Golden Pall Clinic",
+    "category": "Hospital",
+    "city": "Hyderabad",
+    "address": "353, Choudhry Chowk, Placeat Nagar, Hyderabad",
+    "phone": "+91 9530899070",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Modern Supermarket",
+    "category": "Grocery Store",
+    "city": "Jaipur",
+    "address": "69/451, Nori Marg, Vitae Nagar, Jaipur",
+    "phone": "+91 7968064522",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Modern Murthy Spa",
+    "category": "Salon & Spa",
+    "city": "Chandigarh",
+    "address": "H.No. 473, Dar, Fuga Nagar, Chandigarh",
+    "phone": "+91 9569837114",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Thrissur Tools & Traders",
+    "category": "Hardware Store",
+    "city": "Pune",
+    "address": "H.No. 79, Thakur Chowk, Sequi Nagar, Pune",
+    "phone": "+91 8482551800",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "New Swaminathan Hospital",
+    "category": "Hospital",
+    "city": "Mumbai",
+    "address": "H.No. 139, Krishnan Marg, Repellendus Nagar, Mumbai",
+    "phone": "+91 9218831542",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Din Boutique",
+    "category": "Clothing Store",
+    "city": "Jaipur",
+    "address": "23/704, Master Road, Laudantium Nagar, Jaipur",
+    "phone": "+91 8397170562",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Proddatur Bakery",
+    "category": "Bakery",
+    "city": "Surat",
+    "address": "H.No. 345, Devan Chowk, Nesciunt Nagar, Surat",
+    "phone": "+91 9416290492",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Sunrise Tools & Traders",
+    "category": "Hardware Store",
+    "city": "Lucknow",
+    "address": "63/213, Nadig Path, Excepturi Nagar, Lucknow",
+    "phone": "+91 7674346483",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Mammen Salon",
+    "category": "Salon & Spa",
+    "city": "Lucknow",
+    "address": "76/25, Modi Street, Veniam Nagar, Lucknow",
+    "phone": "+91 7645769972",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "National Shenoy Nursing Home",
+    "category": "Hospital",
+    "city": "Surat",
+    "address": "72, Buch Ganj, Soluta Nagar, Surat",
+    "phone": "+91 9003161451",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Dhule Unisex Salon",
+    "category": "Salon & Spa",
+    "city": "Pune",
+    "address": "54/027, Wagle Marg, Numquam Nagar, Pune",
+    "phone": "+91 9666498288",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Chawla Hospital",
+    "category": "Hospital",
+    "city": "Bhopal",
+    "address": "H.No. 880, Pandit Street, Maiores Nagar, Bhopal",
+    "phone": "+91 7781750026",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Sambhal Mobile Store",
+    "category": "Electronics Store",
+    "city": "Pune",
+    "address": "473, Bhatti Road, Sed Nagar, Pune",
+    "phone": "+91 7451785340",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Jha Cake Shop",
+    "category": "Bakery",
+    "city": "Bangalore",
+    "address": "68/410, Radhakrishnan Ganj, Dolor Nagar, Bangalore",
+    "phone": "+91 8604447858",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Metro Digital World",
+    "category": "Electronics Store",
+    "city": "Pune",
+    "address": "02, Jaggi Chowk, Excepturi Nagar, Pune",
+    "phone": "+91 7031473518",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Bikaner Apparel Store",
+    "category": "Clothing Store",
+    "city": "Chandigarh",
+    "address": "H.No. 86, Pai Chowk, Exercitationem Nagar, Chandigarh",
+    "phone": "+91 8611264477",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Shree Hardware",
+    "category": "Hardware Store",
+    "city": "Ahmedabad",
+    "address": "H.No. 975, Dhaliwal Street, Deserunt Nagar, Ahmedabad",
+    "phone": "+91 7722648284",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Giridih Multispeciality Hospital",
+    "category": "Hospital",
+    "city": "Hyderabad",
+    "address": "112, Mitter Path, Ipsum Nagar, Hyderabad",
+    "phone": "+91 9531474921",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Sri Seshadri Auto Care",
+    "category": "Automobile Service",
+    "city": "Delhi",
+    "address": "952, Mital Circle, Pariatur Nagar, Delhi",
+    "phone": "+91 9479815453",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Sunrise Hardware",
+    "category": "Hardware Store",
+    "city": "Jaipur",
+    "address": "H.No. 472, Sachar Ganj, Reprehenderit Nagar, Jaipur",
+    "phone": "+91 9141942444",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Modern Cafe",
+    "category": "Restaurant",
+    "city": "Ahmedabad",
+    "address": "25, Rajagopalan Ganj, Placeat Nagar, Ahmedabad",
+    "phone": "+91 7384641056",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Pondicherry General Store",
+    "category": "Grocery Store",
+    "city": "Lucknow",
+    "address": "17/34, Iyer Zila, Porro Nagar, Lucknow",
+    "phone": "+91 7456237082",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "National Viswanathan Cafe",
+    "category": "Restaurant",
+    "city": "Lucknow",
+    "address": "45/74, Bakshi Marg, Quis Nagar, Lucknow",
+    "phone": "+91 7551752421",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Prime Multispeciality Hospital",
+    "category": "Hospital",
+    "city": "Chennai",
+    "address": "H.No. 851, Manda Street, Doloremque Nagar, Chennai",
+    "phone": null,
+    "source": "Justdial"
+  },
+  {
+    "business_name": "D’Alia Food Court",
+    "category": "Restaurant",
+    "city": "Chennai",
+    "address": "99/63, Shukla Zila, Quasi Nagar, Chennai",
+    "phone": "+91 9331052217",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Royal Varty Tutorials",
+    "category": "Education & Coaching",
+    "city": "Kolkata",
+    "address": "03/172, Sawhney Zila, Corrupti Nagar, Kolkata",
+    "phone": "+91 8229369243",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Sunrise Mane Academy",
+    "category": "Education & Coaching",
+    "city": "Indore",
+    "address": "H.No. 37, Bansal Path, Mollitia Nagar, Indore",
+    "phone": "+91 9874758374",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "New Building Materials",
+    "category": "Hardware Store",
+    "city": "Pune",
+    "address": "88, Vasa Marg, Molestias Nagar, Pune",
+    "phone": "+91 8502293209",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Bally Kirana Store",
+    "category": "Grocery Store",
+    "city": "Pune",
+    "address": "H.No. 986, Ratti Road, A Nagar, Pune",
+    "phone": "+91 8407837767",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Pal Multispeciality Hospital",
+    "category": "Hospital",
+    "city": "Pune",
+    "address": "03/064, Dewan, Asperiores Nagar, Pune",
+    "phone": "+91 8590355054",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Imphal Kitchen",
+    "category": "Restaurant",
+    "city": "Mumbai",
+    "address": "44, Tank, Illo Nagar, Mumbai",
+    "phone": null,
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Samra Hardware",
+    "category": "Hardware Store",
+    "city": "Ahmedabad",
+    "address": "H.No. 488, Trivedi Path, Neque Nagar, Ahmedabad",
+    "phone": "+91 9979927290",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Shree Taneja Multispeciality Hospital",
+    "category": "Hospital",
+    "city": "Bangalore",
+    "address": "28/647, Jaggi Path, Blanditiis Nagar, Bangalore",
+    "phone": "+91 8218497098",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Classic Sehgal Digital World",
+    "category": "Electronics Store",
+    "city": "Mumbai",
+    "address": "57, Mody Marg, Veritatis Nagar, Mumbai",
+    "phone": "+91 9474740689",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Bawa Academy",
+    "category": "Education & Coaching",
+    "city": "Delhi",
+    "address": "34/20, Prakash Ganj, Nemo Nagar, Delhi",
+    "phone": "+91 7434887814",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "New Tyre Shop",
+    "category": "Automobile Service",
+    "city": "Surat",
+    "address": "H.No. 932, Krishnan Nagar, Repudiandae Nagar, Surat",
+    "phone": "+91 9677525806",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Kalita Mart",
+    "category": "Grocery Store",
+    "city": "Bangalore",
+    "address": "31, Chaudhary, Vitae Nagar, Bangalore",
+    "phone": "+91 9394523425",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Kalyan-Dombivli Health Club",
+    "category": "Gym & Fitness",
+    "city": "Pune",
+    "address": "65, Sodhi Ganj, Et Nagar, Pune",
+    "phone": "+91 9467927451",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "National Academy",
+    "category": "Education & Coaching",
+    "city": "Bangalore",
+    "address": "003, Barad Circle, Consequatur Nagar, Bangalore",
+    "phone": "+91 7537767684",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Kirari Suleman Nagar Supermarket",
+    "category": "Grocery Store",
+    "city": "Hyderabad",
+    "address": "15/09, Anand Marg, Dolorem Nagar, Hyderabad",
+    "phone": "+91 8449638474",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Lucknow Salon",
+    "category": "Salon & Spa",
+    "city": "Bangalore",
+    "address": "H.No. 56, Peri Street, Maxime Nagar, Bangalore",
+    "phone": "+91 8407051222",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "City Wason Fashion",
+    "category": "Clothing Store",
+    "city": "Chennai",
+    "address": "11/99, Brahmbhatt Road, Ducimus Nagar, Chennai",
+    "phone": "+91 9262513515",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Panchkula Clinic",
+    "category": "Hospital",
+    "city": "Hyderabad",
+    "address": "H.No. 044, Prashad Circle, Eaque Nagar, Hyderabad",
+    "phone": "+91 7178841370",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Golden Bakery",
+    "category": "Bakery",
+    "city": "Delhi",
+    "address": "H.No. 487, Krishna Zila, Error Nagar, Delhi",
+    "phone": "+91 7039557329",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Khurana Digital World",
+    "category": "Electronics Store",
+    "city": "Kolkata",
+    "address": "32/20, Bhandari Chowk, Saepe Nagar, Kolkata",
+    "phone": "+91 9524319567",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Mitter Realty",
+    "category": "Real Estate",
+    "city": "Delhi",
+    "address": "520, Bobal Road, Facilis Nagar, Delhi",
+    "phone": null,
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Muzaffarnagar Cake Shop",
+    "category": "Bakery",
+    "city": "Jaipur",
+    "address": "26, Jha Road, Eius Nagar, Jaipur",
+    "phone": "+91 8318120803",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Sri Motors",
+    "category": "Automobile Service",
+    "city": "Jaipur",
+    "address": "H.No. 307, Sekhon Street, Aperiam Nagar, Jaipur",
+    "phone": "+91 8675436633",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Metro Tyre Shop",
+    "category": "Automobile Service",
+    "city": "Pune",
+    "address": "622, Vasa Nagar, Architecto Nagar, Pune",
+    "phone": "+91 8433541278",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Dehri Apparel Store",
+    "category": "Clothing Store",
+    "city": "Delhi",
+    "address": "H.No. 113, Bhagat Ganj, Quo Nagar, Delhi",
+    "phone": "+91 7180350539",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Shree Supermarket",
+    "category": "Grocery Store",
+    "city": "Surat",
+    "address": "41/52, Peri, Placeat Nagar, Surat",
+    "phone": "+91 9298611487",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "National Khanna Building Materials",
+    "category": "Hardware Store",
+    "city": "Pune",
+    "address": "54, Rai Ganj, Optio Nagar, Pune",
+    "phone": "+91 7415945227",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Vellore Salon",
+    "category": "Salon & Spa",
+    "city": "Indore",
+    "address": "H.No. 97, Bhattacharyya Nagar, Earum Nagar, Indore",
+    "phone": "+91 7209244465",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Shivpuri Realty",
+    "category": "Real Estate",
+    "city": "Surat",
+    "address": "53/132, Brahmbhatt Ganj, Nobis Nagar, Surat",
+    "phone": "+91 7181675484",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Sri Mobile Store",
+    "category": "Electronics Store",
+    "city": "Pune",
+    "address": "09/64, Sha, Facere Nagar, Pune",
+    "phone": "+91 9208925117",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "New Kirana Store",
+    "category": "Grocery Store",
+    "city": "Jaipur",
+    "address": "21, Saxena Circle, Porro Nagar, Jaipur",
+    "phone": "+91 8545857707",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Akola Electronics",
+    "category": "Electronics Store",
+    "city": "Bangalore",
+    "address": "361, Khanna Ganj, Perferendis Nagar, Bangalore",
+    "phone": "+91 7813564559",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Metro Kannan Gym",
+    "category": "Gym & Fitness",
+    "city": "Chennai",
+    "address": "648, Sagar Nagar, Nobis Nagar, Chennai",
+    "phone": null,
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Star Dhaba",
+    "category": "Restaurant",
+    "city": "Bangalore",
+    "address": "H.No. 69, Singh Circle, Quam Nagar, Bangalore",
+    "phone": "+91 7225870960",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Imphal Hospital",
+    "category": "Hospital",
+    "city": "Pune",
+    "address": "01/350, Sharma Ganj, Eligendi Nagar, Pune",
+    "phone": null,
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Sheth Multispeciality Hospital",
+    "category": "Hospital",
+    "city": "Lucknow",
+    "address": "H.No. 29, Lala Street, Ratione Nagar, Lucknow",
+    "phone": "+91 8938874665",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Royal Supermarket",
+    "category": "Grocery Store",
+    "city": "Bhopal",
+    "address": "85, Behl, Et Nagar, Bhopal",
+    "phone": "+91 7078340539",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Modern Gym",
+    "category": "Gym & Fitness",
+    "city": "Surat",
+    "address": "H.No. 35, Khosla Chowk, Autem Nagar, Surat",
+    "phone": "+91 8232950306",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Rajpur Sonarpur Boutique",
+    "category": "Clothing Store",
+    "city": "Jaipur",
+    "address": "H.No. 21, Choudhury Nagar, Dignissimos Nagar, Jaipur",
+    "phone": "+91 7466546677",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Jodhpur Dhaba",
+    "category": "Restaurant",
+    "city": "Bhopal",
+    "address": "H.No. 901, Grover, Sed Nagar, Bhopal",
+    "phone": "+91 8220570091",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Kara Salon",
+    "category": "Salon & Spa",
+    "city": "Lucknow",
+    "address": "H.No. 10, Karan Ganj, Magnam Nagar, Lucknow",
+    "phone": "+91 8292219808",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Bumb Builders",
+    "category": "Real Estate",
+    "city": "Mumbai",
+    "address": "737, Sachdeva, Repellendus Nagar, Mumbai",
+    "phone": "+91 7855251288",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Bilaspur General Store",
+    "category": "Grocery Store",
+    "city": "Chandigarh",
+    "address": "H.No. 31, Boase, Possimus Nagar, Chandigarh",
+    "phone": "+91 7244736569",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Devan Properties",
+    "category": "Real Estate",
+    "city": "Delhi",
+    "address": "93/863, Manne Street, Dolores Nagar, Delhi",
+    "phone": "+91 8029063282",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Golden Sachdev Motors",
+    "category": "Automobile Service",
+    "city": "Pune",
+    "address": "85/92, Deo, Repellendus Nagar, Pune",
+    "phone": "+91 9793425717",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Prime Gadget Hub",
+    "category": "Electronics Store",
+    "city": "Indore",
+    "address": "235, Sundaram Street, Occaecati Nagar, Indore",
+    "phone": "+91 9806852964",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Srikakulam Spa",
+    "category": "Salon & Spa",
+    "city": "Nagpur",
+    "address": "76, Grover Chowk, Numquam Nagar, Nagpur",
+    "phone": "+91 9218949169",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Warangal Digital World",
+    "category": "Electronics Store",
+    "city": "Mumbai",
+    "address": "22, Dayal Zila, Cum Nagar, Mumbai",
+    "phone": "+91 8802642748",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Shree Hardware",
+    "category": "Hardware Store",
+    "city": "Delhi",
+    "address": "92, Karnik Road, Libero Nagar, Delhi",
+    "phone": null,
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Modern Digital World",
+    "category": "Electronics Store",
+    "city": "Hyderabad",
+    "address": "971, Pau Road, Minima Nagar, Hyderabad",
+    "phone": "+91 7848119828",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Hayer Beauty Parlour",
+    "category": "Salon & Spa",
+    "city": "Hyderabad",
+    "address": "41/53, Rama Circle, Nihil Nagar, Hyderabad",
+    "phone": null,
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Modi Beauty Parlour",
+    "category": "Salon & Spa",
+    "city": "Mumbai",
+    "address": "21/04, Handa, Inventore Nagar, Mumbai",
+    "phone": "+91 8419361773",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Balasubramanian Food Court",
+    "category": "Restaurant",
+    "city": "Kolkata",
+    "address": "695, Mutti Street, Rerum Nagar, Kolkata",
+    "phone": "+91 9976334530",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Chowdhury Clinic",
+    "category": "Hospital",
+    "city": "Ahmedabad",
+    "address": "22/77, Pant Circle, Quidem Nagar, Ahmedabad",
+    "phone": "+91 8634764000",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Udaipur Hardware",
+    "category": "Hardware Store",
+    "city": "Mumbai",
+    "address": "H.No. 65, Kala Marg, Maiores Nagar, Mumbai",
+    "phone": null,
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Classic Coaching Classes",
+    "category": "Education & Coaching",
+    "city": "Bhopal",
+    "address": "29/042, Subramaniam Circle, Sint Nagar, Bhopal",
+    "phone": "+91 9562157069",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Modern Dani Tyre Shop",
+    "category": "Automobile Service",
+    "city": "Indore",
+    "address": "18, Ahuja Ganj, Pariatur Nagar, Indore",
+    "phone": "+91 7589213416",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "United Oza Realty",
+    "category": "Real Estate",
+    "city": "Hyderabad",
+    "address": "H.No. 506, Biswas Zila, Inventore Nagar, Hyderabad",
+    "phone": null,
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Royal Motors",
+    "category": "Automobile Service",
+    "city": "Pune",
+    "address": "29, Nayak Ganj, Natus Nagar, Pune",
+    "phone": "+91 7790244934",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Parbhani Supermarket",
+    "category": "Grocery Store",
+    "city": "Mumbai",
+    "address": "59, Char Road, Tempora Nagar, Mumbai",
+    "phone": "+91 9749932768",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Star Thakkar Garments",
+    "category": "Clothing Store",
+    "city": "Lucknow",
+    "address": "221, Sahota Circle, Eos Nagar, Lucknow",
+    "phone": "+91 7092456095",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Bulandshahr Properties",
+    "category": "Real Estate",
+    "city": "Bangalore",
+    "address": "910, Pant Road, Quas Nagar, Bangalore",
+    "phone": "+91 7575274282",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Dora Spa",
+    "category": "Salon & Spa",
+    "city": "Mumbai",
+    "address": "H.No. 735, Mahal Circle, Assumenda Nagar, Mumbai",
+    "phone": null,
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Keer Bistro",
+    "category": "Restaurant",
+    "city": "Pune",
+    "address": "370, Krish Path, Vitae Nagar, Pune",
+    "phone": "+91 7581552413",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Pai Bistro",
+    "category": "Restaurant",
+    "city": "Bangalore",
+    "address": "H.No. 372, Soni Road, Natus Nagar, Bangalore",
+    "phone": "+91 9773778982",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Metro Beauty Parlour",
+    "category": "Salon & Spa",
+    "city": "Pune",
+    "address": "66/20, Shukla Marg, Eaque Nagar, Pune",
+    "phone": "+91 8057127884",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Classic Grover Mart",
+    "category": "Grocery Store",
+    "city": "Kolkata",
+    "address": "661, Gupta, Saepe Nagar, Kolkata",
+    "phone": "+91 8841490440",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Kade Collections",
+    "category": "Clothing Store",
+    "city": "Surat",
+    "address": "26/15, Sur Road, Est Nagar, Surat",
+    "phone": "+91 9405148602",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Udaipur Electronics",
+    "category": "Electronics Store",
+    "city": "Nagpur",
+    "address": "H.No. 90, Om, Culpa Nagar, Nagpur",
+    "phone": "+91 9525884381",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Memon Gadget Hub",
+    "category": "Electronics Store",
+    "city": "Lucknow",
+    "address": "24/906, Khare Road, Illum Nagar, Lucknow",
+    "phone": "+91 7341175035",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "City Bora Gym",
+    "category": "Gym & Fitness",
+    "city": "Nagpur",
+    "address": "H.No. 955, Chaudry Ganj, Quo Nagar, Nagpur",
+    "phone": "+91 7550193386",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Golden General Store",
+    "category": "Grocery Store",
+    "city": "Surat",
+    "address": "H.No. 94, Cheema Marg, Error Nagar, Surat",
+    "phone": "+91 7817618885",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Green Hospital",
+    "category": "Hospital",
+    "city": "Indore",
+    "address": "H.No. 14, Devan Ganj, Magni Nagar, Indore",
+    "phone": null,
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Siwan Supermarket",
+    "category": "Grocery Store",
+    "city": "Kolkata",
+    "address": "85, Rau Zila, Nulla Nagar, Kolkata",
+    "phone": "+91 8240956036",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Maharaj Cake Shop",
+    "category": "Bakery",
+    "city": "Delhi",
+    "address": "11, Mallick, Vero Nagar, Delhi",
+    "phone": "+91 7241514379",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Shree Cafe",
+    "category": "Restaurant",
+    "city": "Pune",
+    "address": "H.No. 00, Saxena Road, Modi Nagar, Pune",
+    "phone": "+91 9909559212",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Kharagpur Kirana Store",
+    "category": "Grocery Store",
+    "city": "Delhi",
+    "address": "H.No. 865, Oommen Ganj, Illo Nagar, Delhi",
+    "phone": "+91 8413395673",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Royal Builders",
+    "category": "Real Estate",
+    "city": "Bhopal",
+    "address": "810, Natt Circle, Dolorem Nagar, Bhopal",
+    "phone": null,
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Green Murty Collections",
+    "category": "Clothing Store",
+    "city": "Kolkata",
+    "address": "H.No. 661, Gala Chowk, Ratione Nagar, Kolkata",
+    "phone": "+91 7974541135",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Bhatpara Bistro",
+    "category": "Restaurant",
+    "city": "Kolkata",
+    "address": "H.No. 995, Divan Zila, Eius Nagar, Kolkata",
+    "phone": "+91 8182310500",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Nath Grooming Studio",
+    "category": "Salon & Spa",
+    "city": "Chennai",
+    "address": "89/757, Suresh Marg, Dolore Nagar, Chennai",
+    "phone": null,
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Kota Gadget Hub",
+    "category": "Electronics Store",
+    "city": "Surat",
+    "address": "H.No. 31, Kari Road, Hic Nagar, Surat",
+    "phone": "+91 8010462096",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Sri Building Materials",
+    "category": "Hardware Store",
+    "city": "Bhopal",
+    "address": "34/60, Pandey, Harum Nagar, Bhopal",
+    "phone": "+91 8269834232",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Golden Bakery",
+    "category": "Bakery",
+    "city": "Pune",
+    "address": "H.No. 38, Purohit Ganj, Dolores Nagar, Pune",
+    "phone": "+91 8523944524",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Royal Hospital",
+    "category": "Hospital",
+    "city": "Lucknow",
+    "address": "H.No. 66, Kala Path, Hic Nagar, Lucknow",
+    "phone": null,
+    "source": "Justdial"
+  },
+  {
+    "business_name": "National Motors",
+    "category": "Automobile Service",
+    "city": "Kolkata",
+    "address": "78, Talwar, Sunt Nagar, Kolkata",
+    "phone": "+91 9681778495",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Char Tyre Shop",
+    "category": "Automobile Service",
+    "city": "Surat",
+    "address": "30, Singh Ganj, Molestias Nagar, Surat",
+    "phone": "+91 7258761747",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Tripathi Bistro",
+    "category": "Restaurant",
+    "city": "Jaipur",
+    "address": "83/070, Sathe Chowk, Eveniet Nagar, Jaipur",
+    "phone": null,
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Gandhi Mobile Store",
+    "category": "Electronics Store",
+    "city": "Bangalore",
+    "address": "98/44, Kumer Path, Eius Nagar, Bangalore",
+    "phone": null,
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Mody Beauty Parlour",
+    "category": "Salon & Spa",
+    "city": "Surat",
+    "address": "71/514, Dey Ganj, Nulla Nagar, Surat",
+    "phone": "+91 7845051910",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Thoothukudi Beauty Parlour",
+    "category": "Salon & Spa",
+    "city": "Delhi",
+    "address": "H.No. 876, Ghosh Zila, Nulla Nagar, Delhi",
+    "phone": "+91 9806946202",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Mira-Bhayandar Hardware",
+    "category": "Hardware Store",
+    "city": "Bhopal",
+    "address": "H.No. 65, Madan Circle, Pariatur Nagar, Bhopal",
+    "phone": null,
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "United Electronics",
+    "category": "Electronics Store",
+    "city": "Lucknow",
+    "address": "89/953, Sane Street, Quibusdam Nagar, Lucknow",
+    "phone": "+91 7330947498",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Ludhiana CrossFit Box",
+    "category": "Gym & Fitness",
+    "city": "Bhopal",
+    "address": "98, Pal Circle, Esse Nagar, Bhopal",
+    "phone": "+91 8874489817",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Deshmukh Cafe",
+    "category": "Restaurant",
+    "city": "Bangalore",
+    "address": "65/106, Sane Circle, Nostrum Nagar, Bangalore",
+    "phone": "+91 9230862654",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Bava Cake Shop",
+    "category": "Bakery",
+    "city": "Bhopal",
+    "address": "158, Gole, Assumenda Nagar, Bhopal",
+    "phone": null,
+    "source": "Justdial"
+  },
+  {
+    "business_name": "New Agate Multispeciality Hospital",
+    "category": "Hospital",
+    "city": "Bhopal",
+    "address": "96/08, Upadhyay Nagar, Animi Nagar, Bhopal",
+    "phone": "+91 7993050756",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Classic Building Materials",
+    "category": "Hardware Store",
+    "city": "Chandigarh",
+    "address": "88/071, Soni Nagar, Dolorum Nagar, Chandigarh",
+    "phone": "+91 7746927614",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Mysore General Store",
+    "category": "Grocery Store",
+    "city": "Ahmedabad",
+    "address": "34/341, Mukherjee Circle, Porro Nagar, Ahmedabad",
+    "phone": "+91 7292534633",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Anand Apparel Store",
+    "category": "Clothing Store",
+    "city": "Bhopal",
+    "address": "061, Kari Path, Rerum Nagar, Bhopal",
+    "phone": "+91 9841659009",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Shree Garde Motors",
+    "category": "Automobile Service",
+    "city": "Indore",
+    "address": "89/08, Kala Path, Sequi Nagar, Indore",
+    "phone": "+91 8321827779",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Dhaliwal Properties",
+    "category": "Real Estate",
+    "city": "Mumbai",
+    "address": "996, Dasgupta Path, Temporibus Nagar, Mumbai",
+    "phone": "+91 7817514334",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Brahmbhatt Cafe",
+    "category": "Restaurant",
+    "city": "Bhopal",
+    "address": "42/45, Date Marg, Corrupti Nagar, Bhopal",
+    "phone": "+91 9698470846",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Classic Bakery",
+    "category": "Bakery",
+    "city": "Surat",
+    "address": "46, Nagy Road, Deleniti Nagar, Surat",
+    "phone": "+91 8601687862",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Metro Gaba Digital World",
+    "category": "Electronics Store",
+    "city": "Chandigarh",
+    "address": "122, Ratti Path, Similique Nagar, Chandigarh",
+    "phone": "+91 9744843903",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Ajmer General Store",
+    "category": "Grocery Store",
+    "city": "Delhi",
+    "address": "28, Kunda Marg, Sint Nagar, Delhi",
+    "phone": null,
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Mangal Boutique",
+    "category": "Clothing Store",
+    "city": "Chandigarh",
+    "address": "40, Sant Chowk, Dolorum Nagar, Chandigarh",
+    "phone": "+91 7881795404",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Sane Auto Care",
+    "category": "Automobile Service",
+    "city": "Mumbai",
+    "address": "H.No. 060, Choudhary Chowk, Beatae Nagar, Mumbai",
+    "phone": "+91 8969811109",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Green Saran Multispeciality Hospital",
+    "category": "Hospital",
+    "city": "Lucknow",
+    "address": "H.No. 21, Setty Nagar, Iure Nagar, Lucknow",
+    "phone": "+91 8233655706",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Amaravati Nursing Home",
+    "category": "Hospital",
+    "city": "Hyderabad",
+    "address": "243, Randhawa Circle, Est Nagar, Hyderabad",
+    "phone": "+91 7024077045",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Sri Health Club",
+    "category": "Gym & Fitness",
+    "city": "Jaipur",
+    "address": "77/937, Pingle Street, Aperiam Nagar, Jaipur",
+    "phone": "+91 8101946239",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Sri Narain Health Club",
+    "category": "Gym & Fitness",
+    "city": "Chandigarh",
+    "address": "82/845, Muni Marg, Commodi Nagar, Chandigarh",
+    "phone": "+91 8695041496",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Sangha Estate Consultants",
+    "category": "Real Estate",
+    "city": "Kolkata",
+    "address": "83/31, Biswas Street, Ipsum Nagar, Kolkata",
+    "phone": "+91 9147675191",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Gudivada Nursing Home",
+    "category": "Hospital",
+    "city": "Bhopal",
+    "address": "03/77, Karpe Ganj, Natus Nagar, Bhopal",
+    "phone": "+91 8910484978",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Dewas Fitness Studio",
+    "category": "Gym & Fitness",
+    "city": "Nagpur",
+    "address": "H.No. 30, Chokshi Street, Ratione Nagar, Nagpur",
+    "phone": "+91 9201556988",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Madan Clinic",
+    "category": "Hospital",
+    "city": "Chandigarh",
+    "address": "11/401, Sheth Circle, Accusantium Nagar, Chandigarh",
+    "phone": "+91 8542626769",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Classic Wali Clinic",
+    "category": "Hospital",
+    "city": "Nagpur",
+    "address": "H.No. 63, Arya Path, Delectus Nagar, Nagpur",
+    "phone": "+91 7728256567",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Sunrise Rajagopal General Store",
+    "category": "Grocery Store",
+    "city": "Chandigarh",
+    "address": "94/203, Choudhary Road, Recusandae Nagar, Chandigarh",
+    "phone": "+91 8918748541",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Prime Salon",
+    "category": "Salon & Spa",
+    "city": "Ahmedabad",
+    "address": "273, Sehgal Street, Asperiores Nagar, Ahmedabad",
+    "phone": "+91 7637475598",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Sunrise Institute",
+    "category": "Education & Coaching",
+    "city": "Kolkata",
+    "address": "50, Gill Path, Molestias Nagar, Kolkata",
+    "phone": "+91 7494028004",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Royal Mahajan CrossFit Box",
+    "category": "Gym & Fitness",
+    "city": "Kolkata",
+    "address": "54/596, Hans Street, Ducimus Nagar, Kolkata",
+    "phone": "+91 7590920592",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Modern Fitness Studio",
+    "category": "Gym & Fitness",
+    "city": "Surat",
+    "address": "H.No. 220, Pall Nagar, Sapiente Nagar, Surat",
+    "phone": null,
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Yohannan Boutique",
+    "category": "Clothing Store",
+    "city": "Indore",
+    "address": "H.No. 528, Vasa Path, In Nagar, Indore",
+    "phone": "+91 9502021539",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Shimoga Builders",
+    "category": "Real Estate",
+    "city": "Kolkata",
+    "address": "H.No. 028, Srinivasan, Amet Nagar, Kolkata",
+    "phone": "+91 8256010611",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "New Zacharia Car Service Center",
+    "category": "Automobile Service",
+    "city": "Hyderabad",
+    "address": "91/00, Johal Marg, Suscipit Nagar, Hyderabad",
+    "phone": "+91 8740034979",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "City Aurora Coaching Classes",
+    "category": "Education & Coaching",
+    "city": "Mumbai",
+    "address": "H.No. 08, Kaul Circle, Earum Nagar, Mumbai",
+    "phone": "+91 7336560272",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Shree Properties",
+    "category": "Real Estate",
+    "city": "Chennai",
+    "address": "73, Dutta Zila, Dicta Nagar, Chennai",
+    "phone": "+91 7952969759",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Deep Car Service Center",
+    "category": "Automobile Service",
+    "city": "Lucknow",
+    "address": "02/24, Balasubramanian Marg, Doloribus Nagar, Lucknow",
+    "phone": "+91 9953674248",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Gandhi Apparel Store",
+    "category": "Clothing Store",
+    "city": "Bangalore",
+    "address": "884, Din Path, Modi Nagar, Bangalore",
+    "phone": "+91 7429937681",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Royal Bistro",
+    "category": "Restaurant",
+    "city": "Lucknow",
+    "address": "H.No. 87, Munshi Zila, Temporibus Nagar, Lucknow",
+    "phone": "+91 9131614897",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Metro Academy",
+    "category": "Education & Coaching",
+    "city": "Chennai",
+    "address": "86/571, Kapur Path, Illo Nagar, Chennai",
+    "phone": "+91 9141612587",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Machilipatnam Mart",
+    "category": "Grocery Store",
+    "city": "Delhi",
+    "address": "033, Chana Circle, Doloribus Nagar, Delhi",
+    "phone": null,
+    "source": "Justdial"
+  },
+  {
+    "business_name": "City Hardware",
+    "category": "Hardware Store",
+    "city": "Nagpur",
+    "address": "70/174, Karnik Nagar, Cumque Nagar, Nagpur",
+    "phone": "+91 9168123235",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Sunrise Motors",
+    "category": "Automobile Service",
+    "city": "Chennai",
+    "address": "43, Bahri Road, Molestias Nagar, Chennai",
+    "phone": "+91 9024025431",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Kaur Salon",
+    "category": "Salon & Spa",
+    "city": "Indore",
+    "address": "44/970, Nagi, Tempore Nagar, Indore",
+    "phone": "+91 9549244471",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Buch Apparel Store",
+    "category": "Clothing Store",
+    "city": "Pune",
+    "address": "46, Dalal Street, Nisi Nagar, Pune",
+    "phone": null,
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Banik Apparel Store",
+    "category": "Clothing Store",
+    "city": "Nagpur",
+    "address": "416, Pradhan Street, Facilis Nagar, Nagpur",
+    "phone": null,
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Maheshtala Salon",
+    "category": "Salon & Spa",
+    "city": "Bhopal",
+    "address": "02, Minhas Path, Ab Nagar, Bhopal",
+    "phone": null,
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "United Madan Auto Care",
+    "category": "Automobile Service",
+    "city": "Delhi",
+    "address": "H.No. 36, Sundaram Zila, Inventore Nagar, Delhi",
+    "phone": "+91 8496648800",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Sankaran Hardware",
+    "category": "Hardware Store",
+    "city": "Mumbai",
+    "address": "03/15, Joshi, Similique Nagar, Mumbai",
+    "phone": "+91 9792648085",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Green Tutorials",
+    "category": "Education & Coaching",
+    "city": "Pune",
+    "address": "H.No. 49, Thaker Road, Inventore Nagar, Pune",
+    "phone": null,
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Doshi Dhaba",
+    "category": "Restaurant",
+    "city": "Chandigarh",
+    "address": "81/16, Mangat Street, Dolorem Nagar, Chandigarh",
+    "phone": "+91 9931167372",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Modern Chandran Hospital",
+    "category": "Hospital",
+    "city": "Bhopal",
+    "address": "81/68, Dass Zila, Minus Nagar, Bhopal",
+    "phone": "+91 8313262461",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Jammu Nursing Home",
+    "category": "Hospital",
+    "city": "Chandigarh",
+    "address": "528, Sethi Street, Eos Nagar, Chandigarh",
+    "phone": "+91 9126131860",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Wadhwa Electronics",
+    "category": "Electronics Store",
+    "city": "Nagpur",
+    "address": "993, Chacko Road, Explicabo Nagar, Nagpur",
+    "phone": null,
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Varanasi Building Materials",
+    "category": "Hardware Store",
+    "city": "Indore",
+    "address": "53/68, Sarkar Circle, Modi Nagar, Indore",
+    "phone": "+91 8244357002",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Luthra Food Court",
+    "category": "Restaurant",
+    "city": "Chandigarh",
+    "address": "02/529, Rama Chowk, Molestiae Nagar, Chandigarh",
+    "phone": "+91 8599424802",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Sri Baral Hardware",
+    "category": "Hardware Store",
+    "city": "Mumbai",
+    "address": "368, Singhal Street, Laboriosam Nagar, Mumbai",
+    "phone": null,
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Classic Parikh Motors",
+    "category": "Automobile Service",
+    "city": "Indore",
+    "address": "H.No. 10, Ramaswamy Zila, Ea Nagar, Indore",
+    "phone": "+91 9255291033",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Berhampur Confectionery",
+    "category": "Bakery",
+    "city": "Surat",
+    "address": "18, Dhawan Ganj, Nobis Nagar, Surat",
+    "phone": "+91 9216094070",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Mitra Electronics",
+    "category": "Electronics Store",
+    "city": "Chandigarh",
+    "address": "H.No. 618, Lanka Zila, Inventore Nagar, Chandigarh",
+    "phone": "+91 8537774990",
+    "source": "Google Maps"
+  },
+  {
+    "business_name": "Borah Beauty Parlour",
+    "category": "Salon & Spa",
+    "city": "Indore",
+    "address": "420, Ben Street, Soluta Nagar, Indore",
+    "phone": "+91 7911416599",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Lad Apparel Store",
+    "category": "Clothing Store",
+    "city": "Jaipur",
+    "address": "H.No. 052, Mutti Path, Odit Nagar, Jaipur",
+    "phone": null,
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Amravati Realty",
+    "category": "Real Estate",
+    "city": "Ahmedabad",
+    "address": "248, Ram Circle, Atque Nagar, Ahmedabad",
+    "phone": "+91 7388975191",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Aizawl Academy",
+    "category": "Education & Coaching",
+    "city": "Mumbai",
+    "address": "97, Devi Circle, Deleniti Nagar, Mumbai",
+    "phone": null,
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Star Rajagopalan Kitchen",
+    "category": "Restaurant",
+    "city": "Chandigarh",
+    "address": "H.No. 77, Pandit Road, Ducimus Nagar, Chandigarh",
+    "phone": "+91 8842637112",
+    "source": "Sulekha"
+  },
+  {
+    "business_name": "Modern Institute",
+    "category": "Education & Coaching",
+    "city": "Ahmedabad",
+    "address": "96/895, Sheth Ganj, Occaecati Nagar, Ahmedabad",
+    "phone": "+91 9766669566",
+    "source": "Justdial"
+  },
+  {
+    "business_name": "Green Ramesh Tyre Shop",
+    "category": "Automobile Service",
+    "city": "Indore",
+    "address": "66/133, Dash, Accusamus Nagar, Indore",
+    "phone": "+91 7373622771",
+    "source": "Sulekha"
+  }
+]
