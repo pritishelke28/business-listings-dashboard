@@ -1,3 +1,34 @@
+# Business Listings Dashboard
+
+A full-stack dashboard that collects, stores, and visualizes business listing data, built for the Honeybee Digital Python Development Intern assignment.
+
+**Stack:** React.js (Vite) · FastAPI · MySQL
+
+---
+
+## What's inside
+
+business-dashboard/
+├── backend/
+│ ├── app/
+│ │ ├── main.py # FastAPI app + all routes
+│ │ ├── models.py # SQLAlchemy model (listing_master)
+│ │ ├── schemas.py # Pydantic request/response schemas
+│ │ └── database.py # DB connection/session
+│ ├── data_collection/
+│ │ ├── generate_data.py # produces the dataset actually used
+│ │ ├── scraper_reference.py # reference live-scraper (see note below)
+│ │ └── listings.json/.csv # generated output
+│ ├── seed_db.py # loads listings.json into MySQL
+│ ├── requirements.txt
+│ └── .env.example
+├── frontend/ # React + Recharts dashboard
+├── database/
+│ ├── schema.sql
+│ └── listing_master_dump.sql # 550-row data dump
+└── README.md
+
+
 ## Data collection approach — read this first
 
 I want to be upfront about this rather than hide it: **the 550 listings in this submission are generated, not live-scraped**, and I built it that way deliberately, using the option the brief explicitly allows ("You may use mock/sample data if scraping is restricted, clearly explain your approach").
