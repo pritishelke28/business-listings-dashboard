@@ -6,28 +6,36 @@ A full-stack dashboard that collects, stores, and visualizes business listing da
 
 ---
 
-## What's inside
+## 📂 What's Inside
 
+```text
 business-dashboard/
+│
 ├── backend/
-│ ├── app/
-│ │ ├── main.py # FastAPI app + all routes
-│ │ ├── models.py # SQLAlchemy model (listing_master)
-│ │ ├── schemas.py # Pydantic request/response schemas
-│ │ └── database.py # DB connection/session
-│ ├── data_collection/
-│ │ ├── generate_data.py # produces the dataset actually used
-│ │ ├── scraper_reference.py # reference live-scraper (see note below)
-│ │ └── listings.json/.csv # generated output
-│ ├── seed_db.py # loads listings.json into MySQL
-│ ├── requirements.txt
-│ └── .env.example
-├── frontend/ # React + Recharts dashboard
+│   ├── app/
+│   │   ├── main.py
+│   │   ├── models.py
+│   │   ├── schemas.py
+│   │   └── database.py
+│   │
+│   ├── data_collection/
+│   │   ├── generate_data.py
+│   │   ├── scraper_reference.py
+│   │   ├── listings.json
+│   │   └── listings.csv
+│   │
+│   ├── seed_db.py
+│   ├── requirements.txt
+│   └── .env.example
+│
+├── frontend/
+│
 ├── database/
-│ ├── schema.sql
-│ └── listing_master_dump.sql # 550-row data dump
+│   ├── schema.sql
+│   └── listing_master_dump.sql
+│
 └── README.md
-
+```
 
 ## Data collection approach — read this first
 
